@@ -1,10 +1,10 @@
 {
-  "version": "20261206.1604-87c9be5",
+  "version": "20261206.1607-87c9be5",
   "huella": "bfd9a4be9ccc2586",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261206.1604-87c9be5/tuvendor-ota-20261206.1604-87c9be5.bundle",
-  "sha256": "580cdc83f66f4569ca65ae0f73c545fc1e7fa34744c287c0582bfcf7ac5b59c9",
-  "firma": "MEUCIBaFSwKBsaPJ3yyV2UMeh1Dunn6Me3ME3SUvGu8GGUrvAiEA77KgF4+8jA3LJfe4rjNEyjHUlCLuaDe1olb7j5uau18=",
-  "notas": "Prueba OTA: paquete bueno",
-  "fecha": "2026-12-06T16:04:55-05:00",
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261206.1607-87c9be5/tuvendor-ota-20261206.1607-87c9be5.bundle",
+  "sha256": "5c8276693f3ab7432b76821cab44e042178c22ea4587eeb6be592d09a5dde648",
+  "firma": "MEQCIGbtf5W6fjsGYLSw4dWylH2H6PqYmmSfvcjugyIvj76eAiBkKupmqFRqq9SxWrxN0FJcn4fjfu8dae1E1K9udOmOXQ==",
+  "notas": "PRUEBA: paquete roto a propósito (vuelta atrás)",
+  "fecha": "2026-12-06T16:08:02-05:00",
   "commit": "87c9be5"
 }
