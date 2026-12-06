@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TuVendor POS · Tu Vendor</title>
+<meta name="description" content="Descargue TuVendor POS para Android y Windows: punto de venta, Vista en Planta y cocina, también sin internet.">
+<link rel="icon" href="img/icono.png">
+<style>
+  :root { --navy:#003677; --cielo:#2a95ff; --azul:#1a56a4; --texto:#0b2545; --suave:#5b6b80; --fondo:#f4f7fb; --borde:#dde6f0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--fondo); color:var(--texto); line-height:1.5; }
+  main { max-width:560px; margin:0 auto; padding:28px 16px 40px; }
+  .logo { height:22px; display:block; margin:0 auto 28px; }
+  .tarjeta { background:#fff; border:1px solid var(--borde); border-radius:20px; padding:28px 22px; text-align:center; box-shadow:0 6px 24px rgba(11,48,96,.07); }
+  .icono { width:96px; height:96px; border-radius:22px; }
+  h1 { font-size:26px; margin:14px 0 4px; color:var(--navy); }
+  .version { color:var(--suave); font-size:15px; min-height:22px; }
+  .botones { display:flex; flex-direction:column; gap:12px; margin:22px auto 4px; max-width:340px; }
+  .boton { display:block; padding:16px 20px; border-radius:14px; background:var(--navy); color:#fff; font-size:18px; font-weight:700; text-decoration:none; }
+  .boton:active { background:var(--azul); }
+  .boton.segundo { background:#fff; color:var(--navy); border:2px solid var(--navy); }
+  .peso { display:block; font-size:13px; font-weight:400; opacity:.8; margin-top:2px; }
+  h2 { font-size:17px; margin:30px 0 8px; color:var(--navy); }
+  h3 { font-size:15px; margin:16px 0 4px; }
+  ol, ul { padding-left:22px; margin:0; }
+  li { margin:6px 0; }
+  .novedades { background:#fff; border:1px solid var(--borde); border-radius:14px; padding:14px 18px; white-space:pre-line; font-size:15px; }
+  .pie { margin-top:32px; font-size:13px; color:var(--suave); text-align:center; }
+  a { color:var(--azul); }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="img/logo.png" alt="Tu Vendor">
+  <div class="tarjeta">
+    <img class="icono" src="img/icono.png" alt="">
+    <h1>TuVendor POS</h1>
+    <div class="version" id="version">Para tablets y teléfonos Android, y computadoras con Windows</div>
+    <div class="botones" id="botones">
+      <a class="boton" id="android" href="https://github.com/dayronpf/tuvendor-pos-app/releases/latest/download/tuvendor-pos.apk">Descargar para Android<span class="peso" id="peso-android">tuvendor-pos.apk</span></a>
+      <a class="boton segundo" id="windows" href="https://github.com/dayronpf/tuvendor-pos-app/releases/latest/download/tuvendor-pos-windows.exe">Descargar para Windows<span class="peso" id="peso-windows">tuvendor-pos-windows.exe</span></a>
+    </div>
+  </div>
+
+  <h2>Cómo instalarla</h2>
+  <h3>Android</h3>
+  <ol>
+    <li>Abra esta página desde la tablet o el teléfono y toque <b>Descargar para Android</b>.</li>
+    <li>Abra el archivo descargado. Si Android lo pide, permita instalar apps de esta fuente.</li>
+    <li>Abra TuVendor POS, toque la tuerca del inicio y escanee el QR del equipo que genera el sistema.</li>
+  </ol>
+  <h3>Windows</h3>
+  <ol>
+    <li>Toque <b>Descargar para Windows</b> y abra <b>tuvendor-pos-windows.exe</b>.</li>
+    <li>Si Windows muestra «Windows protegió su PC», toque <b>Más información</b> y luego <b>Ejecutar de todas formas</b>.</li>
+    <li>Siga el instalador. Queda un acceso directo <b>TuVendor POS</b> en el escritorio.</li>
+  </ol>
+
+  <h2>Cómo actualizarla</h2>
+  <p style="margin:0">Descargue de nuevo desde esta misma página e instale encima. El equipo conserva su configuración.</p>
+
+  <div id="bloque-novedades" hidden>
+    <h2>Novedades de esta versión</h2>
+    <div class="novedades" id="novedades"></div>
+  </div>
+
+  <div class="pie">
+    Versiones anteriores en <a href="https://github.com/dayronpf/tuvendor-pos-app/releases">Releases</a> ·
+    Manuales en <a href="https://ayuda.tuvendor.cloud">ayuda.tuvendor.cloud</a>
+  </div>
+</main>
+<script>
+  // En una computadora con Windows, el botón de Windows va primero.
+  if (/Windows NT/i.test(navigator.userAgent)) {
+    var b = document.getElementById('botones'), w = document.getElementById('windows'), a = document.getElementById('android');
+    b.insertBefore(w, a); w.classList.remove('segundo'); a.classList.add('segundo');
+  }
+  // Muestra la versión, el peso y las novedades de la última publicación (si GitHub responde).
+  fetch('https://api.github.com/repos/dayronpf/tuvendor-pos-app/releases/latest')
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d) return;
+      var fecha = new Date(d.published_at).toLocaleDateString('es-PA', { day: 'numeric', month: 'long', year: 'numeric' });
+      document.getElementById('version').textContent = (d.name || d.tag_name) + ' · ' + fecha;
+      var peso = function (nombre, id) {
+        var x = (d.assets || []).find(function (a) { return a.name === nombre; });
+        if (x) document.getElementById(id).textContent = nombre + ' · ' + Math.round(x.size / 1048576) + ' MB';
+      };
+      peso('tuvendor-pos.apk', 'peso-android');
+      peso('tuvendor-pos-windows.exe', 'peso-windows');
+      var cuerpo = (d.body || '').split(/\n\s*Descarga:/)[0].trim();
+      if (cuerpo) {
+        document.getElementById('novedades').textContent = cuerpo.replace(/^TuVendor POS [^\n]*\n*/, '');
+        document.getElementById('bloque-novedades').hidden = false;
+      }
+    })
+    .catch(function () {});
+</script>
+</body>
+</html>
