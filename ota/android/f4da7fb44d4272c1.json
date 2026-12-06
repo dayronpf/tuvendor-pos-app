@@ -1,0 +1,10 @@
+{
+  "version": "20261206.1559-0f57967",
+  "huella": "f4da7fb44d4272c1",
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261206.1559-0f57967/tuvendor-ota-20261206.1559-0f57967.bundle",
+  "sha256": "56474088ecc83ecced24d683ab16469d9084b8267ee0250bbc7442aee75f2682",
+  "firma": "MEQCIBzv5gYTxf61ILqtKwtZwlVqj5amg1ZEPVdmuxDWKVCjAiAHXkHo29YiGzpNroHfGJ4LY4v5BlL/Ygk9dIGWFsNBDg==",
+  "notas": "Prueba OTA: mismo código del APK",
+  "fecha": "2026-12-06T16:00:10-05:00",
+  "commit": "0f57967"
+}
