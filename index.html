@@ -81,7 +81,8 @@
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
       if (!d) return;
-      var fecha = new Date(d.published_at).toLocaleDateString('es-PA', { day: 'numeric', month: 'long', year: 'numeric' });
+      // Fecha y hora de Panamá: se publican varias versiones el mismo día.
+      var fecha = new Date(d.published_at).toLocaleString('es-PA', { day: 'numeric', month: 'long', year: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/Panama' });
       document.getElementById('version').textContent = (d.name || d.tag_name) + ' · ' + fecha;
       var peso = function (nombre, id) {
         var x = (d.assets || []).find(function (a) { return a.name === nombre; });
