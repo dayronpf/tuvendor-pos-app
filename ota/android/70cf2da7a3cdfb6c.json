@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1557-2d94808",
+  "version": "20261207.1613-9b83cab",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1557-2d94808/tuvendor-ota-20261207.1557-2d94808.bundle",
-  "sha256": "5cbdf46ef73089b2e452c43a3bb6bd1e1b7357a0ccdbbca10df714be2b187146",
-  "firma": "MEUCIClEtCEImXCh6RLxX0yGik8yffKQj9ySjA5K6TdbQWrIAiEAvYw9Jfe6fUZDV9Z0W3XM/UCQD38C9fOTZUFX97tJ+jc=",
-  "notas": "Impresoras: hoja de editar completa y sin abrirse detrás de Administración",
-  "fecha": "2026-12-07T15:57:57-05:00",
-  "commit": "2d94808"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1613-9b83cab/tuvendor-ota-20261207.1613-9b83cab.bundle",
+  "sha256": "a9d8408d12740b96814e6c7e6400f14b03553f30aef35e172feff91b74d68025",
+  "firma": "MEUCIHijZF4GniHAgtJh7WSkMfNcSFaeExl5lwJ6LkBkjLc8AiEAztl0soFyYk9M5aDA1GC73gGZU5z4BLUjczPABqYFcw8=",
+  "notas": "Ventas: columna Fiscal, ver factura y FE, rango de fechas; Productos: Stock",
+  "fecha": "2026-12-07T16:13:47-05:00",
+  "commit": "9b83cab"
 }
