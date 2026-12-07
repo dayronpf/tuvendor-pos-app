@@ -1,10 +1,10 @@
 {
-  "version": "20261206.1610-87c9be5",
+  "version": "20261206.2107-d908c8a",
   "huella": "bfd9a4be9ccc2586",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261206.1610-87c9be5/tuvendor-ota-20261206.1610-87c9be5.bundle",
-  "sha256": "cb1dbf2e990c4d31945c860315595606d99c878a98662f4bce64de5df236fe0c",
-  "firma": "MEUCIQDWmuGB0ss8JhcVn2ntKRK7EQ534YjNqEAg+7AUx2pEFAIgREX9bZFNYOn1AA+u5JoRXhRoKfmuv/W+9r8QK+7Jghw=",
-  "notas": "Cobro con varios métodos, mesas sin internet y OTA",
-  "fecha": "2026-12-06T16:11:02-05:00",
-  "commit": "87c9be5"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261206.2107-d908c8a/tuvendor-ota-20261206.2107-d908c8a.bundle",
+  "sha256": "8d1c64b5f3d7a05fef2c9ba4e1fb74abafe708b0bdb48ccea6529a38ec204028",
+  "firma": "MEUCIF5Lfg2SZqpz4WLNHbPqV/43S0LmTfCbIjgmdtdQ/yJVAiEAjrEFe+01YPkORqGZ+gMbkv0Mh8mWYzNWWWtL0Ma/2xk=",
+  "notas": "Mismo código del APK 1.0.17",
+  "fecha": "2026-12-06T21:07:56-05:00",
+  "commit": "d908c8a"
 }
