@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1202-df2e0d4",
+  "version": "20261207.1211-b4423a0",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1202-df2e0d4/tuvendor-ota-20261207.1202-df2e0d4.bundle",
-  "sha256": "38a95b977eb9197076adf2bc40452b92e6b16cf50087ddcef96d87187985bcad",
-  "firma": "MEUCIGky/Kf2gRR7ShzgSArH0/cARAbu1kBFGxHUzFeutLJRAiEA4/7Tgnl9KJLhqfrM0h+CFnAKyGvrzVMfwXXOuieF0ks=",
-  "notas": "Pantallas estandarizadas: una fila de filtros y encabezado común",
-  "fecha": "2026-12-07T12:02:49-05:00",
-  "commit": "df2e0d4"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1211-b4423a0/tuvendor-ota-20261207.1211-b4423a0.bundle",
+  "sha256": "64347e6c5791e32b7d13a871ecf8950df4ff86742d228715880183132913cd4a",
+  "firma": "MEUCIQCslcKAnLPDeZyKjakPam7C0GxMEUWsoc+jrCFwWZkSMgIgNOs+rC4DXjU3S40BbT21rTYrR7N2VCohG1El30Pasz4=",
+  "notas": "El equipo no se desenlaza solo, la sesión no se cierra por un error suelto y ojo en la contraseña",
+  "fecha": "2026-12-07T12:12:11-05:00",
+  "commit": "b4423a0"
 }
