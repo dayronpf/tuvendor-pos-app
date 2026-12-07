@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1236-732e068",
+  "version": "20261207.1244-9a5339d",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1236-732e068/tuvendor-ota-20261207.1236-732e068.bundle",
-  "sha256": "df589d9b1c1003359a43a2628e68b22af2e956bfa1c8cb47432496eccb120be9",
-  "firma": "MEUCIQDLSnX928bad49PC8cPSwuDDd6gZgKqBWBR+/jXpgeaqgIgZj2Hx4MnVojWp1l4iIkIw1k+f305Z8yWvCh+7dAVsL8=",
-  "notas": "Ajustes en un solo menú y Vista en Planta",
-  "fecha": "2026-12-07T12:36:31-05:00",
-  "commit": "732e068"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1244-9a5339d/tuvendor-ota-20261207.1244-9a5339d.bundle",
+  "sha256": "75dd976a06b3554896c49beb76052d2b6202ca21195f1300b69bf29e34986a0b",
+  "firma": "MEUCIQCN3NxS1cfq1UUn+aQqJxvWIoXrmBuRYFSGrE2sDM5jIQIgLIchlWUKP9ja5LHPsf00GDcXIrVPnTKVmcZBGK6yZAw=",
+  "notas": "Ajustes › Agente Factura Fácil: puerto del agente propio de este equipo",
+  "fecha": "2026-12-07T12:44:33-05:00",
+  "commit": "9a5339d"
 }
