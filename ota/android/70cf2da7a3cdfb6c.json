@@ -1,10 +1,10 @@
 {
-  "version": "20261207.0725-3c5a094",
+  "version": "20261207.1008-3e3e52b",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.0725-3c5a094/tuvendor-ota-20261207.0725-3c5a094.bundle",
-  "sha256": "03caacdbfc428d0e7e12f32aab017e3f71bcd2abac53f17b165b2ca4afaa4a55",
-  "firma": "MEUCIChXxN6fJn+lxL1L9zgaxD1P7e6tzdVfdhdA3gR+C98pAiEA5Azy9ePoGMCRCJHtZIBYf853cK1PICA7CGaoM/PfzfA=",
-  "notas": "Mismo código del APK 1.0.22",
-  "fecha": "2026-12-07T07:25:14-05:00",
-  "commit": "3c5a094"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1008-3e3e52b/tuvendor-ota-20261207.1008-3e3e52b.bundle",
+  "sha256": "592ee7dcaba5481bedfa64cfcb1a057c9accffbb97e87a849e4f4e49f40e135c",
+  "firma": "MEUCIF0TG9+CW4KMxPg8oaaea2Cc0KVyViLFrh+6ATOTvG7LAiEA3nSAHdaxvb2b1tnrHFpHYnAlt2uujG7noLIZhFumLgw=",
+  "notas": "Vista Previa del cierre ajustada al alto de la pantalla",
+  "fecha": "2026-12-07T10:09:15-05:00",
+  "commit": "3e3e52b"
 }
