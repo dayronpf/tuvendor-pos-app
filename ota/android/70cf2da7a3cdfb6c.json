@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1244-9a5339d",
+  "version": "20261207.1249-bd179b9",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1244-9a5339d/tuvendor-ota-20261207.1244-9a5339d.bundle",
-  "sha256": "75dd976a06b3554896c49beb76052d2b6202ca21195f1300b69bf29e34986a0b",
-  "firma": "MEUCIQCN3NxS1cfq1UUn+aQqJxvWIoXrmBuRYFSGrE2sDM5jIQIgLIchlWUKP9ja5LHPsf00GDcXIrVPnTKVmcZBGK6yZAw=",
-  "notas": "Ajustes › Agente Factura Fácil: puerto del agente propio de este equipo",
-  "fecha": "2026-12-07T12:44:33-05:00",
-  "commit": "9a5339d"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1249-bd179b9/tuvendor-ota-20261207.1249-bd179b9.bundle",
+  "sha256": "b6fe5aea6eb945014a19e4dc0d8bfbf28598affcb0d8d5f4fe02868f80372754",
+  "firma": "MEUCIHSDA6FDXs3zAG1T2rw6v/1K1XlhlQY1JrKuW8eXCr4iAiEAjW/hRhkrdKv1JaWIVfl+dNmK+AarLr5s2REi8PzDk/U=",
+  "notas": "Agente Factura Fácil por sucursal: elegir sucursal, probar conexión y puerto del equipo por sucursal",
+  "fecha": "2026-12-07T12:49:46-05:00",
+  "commit": "bd179b9"
 }
