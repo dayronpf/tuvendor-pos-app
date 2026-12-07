@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1216-e9697a8",
+  "version": "20261207.1221-fdd1456",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1216-e9697a8/tuvendor-ota-20261207.1216-e9697a8.bundle",
-  "sha256": "7a798fac78d7d598efd93a40b6ff3e2935a2f67595109a94e0de0b3fd68750ae",
-  "firma": "MEQCIDiE7CIrll89hfJArJoliiVy6e5MNPtZTrztbwftI7I8AiAP36Ee0JLAdyUVSI5cI8V4/iLU+/IqnXf7pBKtjIRZeg==",
-  "notas": "Versión a la vista en el login y en todas las pantallas",
-  "fecha": "2026-12-07T12:16:40-05:00",
-  "commit": "e9697a8"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1221-fdd1456/tuvendor-ota-20261207.1221-fdd1456.bundle",
+  "sha256": "7eddf1cdd4e1958c239cc48d7e8c25d124ffb4aeb9444d58e40322a16dbaa10a",
+  "firma": "MEQCIH8v3l3FAwLigY6UGcu/MbaLeuNzlD6UhMns/9tfxuBqAiARBgqXZKahLZsBHUa2v3sgKI2P8fUw6EtzHB3pWu4Fsw==",
+  "notas": "Marca TuVendor en la versión y el login",
+  "fecha": "2026-12-07T12:21:45-05:00",
+  "commit": "fdd1456"
 }
