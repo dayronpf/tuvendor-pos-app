@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1008-3e3e52b",
+  "version": "20261207.1014-65e38a8",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1008-3e3e52b/tuvendor-ota-20261207.1008-3e3e52b.bundle",
-  "sha256": "592ee7dcaba5481bedfa64cfcb1a057c9accffbb97e87a849e4f4e49f40e135c",
-  "firma": "MEUCIF0TG9+CW4KMxPg8oaaea2Cc0KVyViLFrh+6ATOTvG7LAiEA3nSAHdaxvb2b1tnrHFpHYnAlt2uujG7noLIZhFumLgw=",
-  "notas": "Vista Previa del cierre ajustada al alto de la pantalla",
-  "fecha": "2026-12-07T10:09:15-05:00",
-  "commit": "3e3e52b"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1014-65e38a8/tuvendor-ota-20261207.1014-65e38a8.bundle",
+  "sha256": "07666ad9eadb44681ea15889884b35c5d72060a9e6e55fd587c20afdfcddf2af",
+  "firma": "MEUCIQD4HOtpPtwc4S+1TVq5trq/kP640R0UmXuPRHPDGVtb6AIgXXBeDPhuWPEZiPfCIytQ1W+EEidwI+s8v/Bf7f1lFcU=",
+  "notas": "Vista Previa del cierre con montos alineados",
+  "fecha": "2026-12-07T10:15:17-05:00",
+  "commit": "65e38a8"
 }
