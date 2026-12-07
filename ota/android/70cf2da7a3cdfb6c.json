@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1111-0510c06",
+  "version": "20261207.1112-6bd2f2e",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1111-0510c06/tuvendor-ota-20261207.1111-0510c06.bundle",
-  "sha256": "a30a4e50ae35f38281041a270f0c5a87a20808d0a55afdacd7ffdb50e3db11bc",
-  "firma": "MEUCIQC8Cpw80DujWHOJ7xNNWQ8CXperxyBerMp0QMUc24OE3wIgEZETqzlyPO1eL0D/l9INpFB2LRDWh/mVXVOdUabflnM=",
-  "notas": "Botón de actualizar centrado",
-  "fecha": "2026-12-07T11:12:02-05:00",
-  "commit": "0510c06"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1112-6bd2f2e/tuvendor-ota-20261207.1112-6bd2f2e.bundle",
+  "sha256": "4e96dea0d646a2c0a804775f3f1f221b2d400efcde525f21cb826067c48f8cdd",
+  "firma": "MEQCICqSKFKlyIPyh5EE41F3fvo82Ea7UCsL7lMMTUcZXEK6AiAlZJeHfbShV5mHjJ9tFIWE/zoMrtEPRAJNPks9d5BSIA==",
+  "notas": "Título de Administración centrado",
+  "fecha": "2026-12-07T11:13:12-05:00",
+  "commit": "6bd2f2e"
 }
