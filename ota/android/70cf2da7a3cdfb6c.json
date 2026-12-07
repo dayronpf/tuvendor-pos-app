@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1249-bd179b9",
+  "version": "20261207.1313-17dd04e",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1249-bd179b9/tuvendor-ota-20261207.1249-bd179b9.bundle",
-  "sha256": "b6fe5aea6eb945014a19e4dc0d8bfbf28598affcb0d8d5f4fe02868f80372754",
-  "firma": "MEUCIHSDA6FDXs3zAG1T2rw6v/1K1XlhlQY1JrKuW8eXCr4iAiEAjW/hRhkrdKv1JaWIVfl+dNmK+AarLr5s2REi8PzDk/U=",
-  "notas": "Agente Factura Fácil por sucursal: elegir sucursal, probar conexión y puerto del equipo por sucursal",
-  "fecha": "2026-12-07T12:49:46-05:00",
-  "commit": "bd179b9"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1313-17dd04e/tuvendor-ota-20261207.1313-17dd04e.bundle",
+  "sha256": "484fd2c9cb44be88fec74266fc24d3f3e7bdf50a19485a884c4844c911925d9c",
+  "firma": "MEUCIQDVW46NKn55wg7rKMhSANcYDs/bmWZBWQM+e5eXK5zrtgIgYQAeIg2WuIyQHVNkuz62d0imp10tOXNhz76j3UeCBTo=",
+  "notas": "Agente Factura Fácil: llamada directa al agente (sin el puente /ff)",
+  "fecha": "2026-12-07T13:13:41-05:00",
+  "commit": "17dd04e"
 }
