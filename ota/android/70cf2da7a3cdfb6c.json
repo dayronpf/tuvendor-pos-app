@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1049-aafacff",
+  "version": "20261207.1108-69827b1",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1049-aafacff/tuvendor-ota-20261207.1049-aafacff.bundle",
-  "sha256": "98fca4f175d6c2430e8106372e49e0c9e9d10a08fecf7d50a318dc16bf77156b",
-  "firma": "MEUCIQDPak5DVpk5UUQCtURnKtS2GruSnrUT5E2+mhBlu0yK7AIgIyiQXRz5gDwrFX119pHF60dFaZVSIJGJawoJSXL2I3w=",
-  "notas": "Avisos de actualización: versión a la vista, Actualizar ahora y aviso al actualizar",
-  "fecha": "2026-12-07T10:49:54-05:00",
-  "commit": "aafacff"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1108-69827b1/tuvendor-ota-20261207.1108-69827b1.bundle",
+  "sha256": "0042182d971e8f6ea456633c717fd890816ffce473ddc567826e902518a46481",
+  "firma": "MEUCIQC+nm9S59ds21mgeUWRuo1NkLyH2j7lp2M6orsBfEQXGAIgKP+vbpVA63vQQGkvl8+3wHs7V4yOPelFLMFG44Ukio8=",
+  "notas": "Administración: barra de filtros compacta y botón del usuario",
+  "fecha": "2026-12-07T11:08:58-05:00",
+  "commit": "69827b1"
 }
