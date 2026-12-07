@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1047-63244fa",
+  "version": "20261207.1049-aafacff",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1047-63244fa/tuvendor-ota-20261207.1047-63244fa.bundle",
-  "sha256": "5ba8c603e9535da8176c777c59bc240f3db8a55eb1036831eeddce1a88c07715",
-  "firma": "MEUCIEyJEr6MOvF2BvLIaixIN1rO/Sihdbn6kPkYYReZpbWmAiEA05IBvbb54Rs2d79im6PkApP+m9AH4aT/n5IGAU/F+mA=",
-  "notas": "Botones de Ventas más cómodos para pantalla táctil",
-  "fecha": "2026-12-07T10:47:35-05:00",
-  "commit": "63244fa"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1049-aafacff/tuvendor-ota-20261207.1049-aafacff.bundle",
+  "sha256": "98fca4f175d6c2430e8106372e49e0c9e9d10a08fecf7d50a318dc16bf77156b",
+  "firma": "MEUCIQDPak5DVpk5UUQCtURnKtS2GruSnrUT5E2+mhBlu0yK7AIgIyiQXRz5gDwrFX119pHF60dFaZVSIJGJawoJSXL2I3w=",
+  "notas": "Avisos de actualización: versión a la vista, Actualizar ahora y aviso al actualizar",
+  "fecha": "2026-12-07T10:49:54-05:00",
+  "commit": "aafacff"
 }
