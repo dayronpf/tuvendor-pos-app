@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1221-fdd1456",
+  "version": "20261207.1227-954d882",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1221-fdd1456/tuvendor-ota-20261207.1221-fdd1456.bundle",
-  "sha256": "7eddf1cdd4e1958c239cc48d7e8c25d124ffb4aeb9444d58e40322a16dbaa10a",
-  "firma": "MEQCIH8v3l3FAwLigY6UGcu/MbaLeuNzlD6UhMns/9tfxuBqAiARBgqXZKahLZsBHUa2v3sgKI2P8fUw6EtzHB3pWu4Fsw==",
-  "notas": "Marca TuVendor en la versión y el login",
-  "fecha": "2026-12-07T12:21:45-05:00",
-  "commit": "fdd1456"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1227-954d882/tuvendor-ota-20261207.1227-954d882.bundle",
+  "sha256": "26006bea5b946024d7d512fba880d091e7536c8dc5dca8c0486d6cb02774be2a",
+  "firma": "MEUCIHJTyeZG0Q/UWvOguxY5K3zTbNHLOy76ubA6Z1e1ouIpAiEAiYTVFmcXh5hLJmiGdW1/yT7e5K/LQcfjhqWXRapwVmI=",
+  "notas": "Ajustes e Impresoras con el mismo diseño que Administración",
+  "fecha": "2026-12-07T12:27:33-05:00",
+  "commit": "954d882"
 }
