@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1638-f781e04",
+  "version": "20261207.1641-a911c21",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1638-f781e04/tuvendor-ota-20261207.1638-f781e04.bundle",
-  "sha256": "ee76729c65972d1dfa78fe999141521b9caedbc0b07f40b1acb2ec9289c6ffb0",
-  "firma": "MEQCIBroqvRFEtFyayxvjOplPuggzMAYlihQxTBAWgMkYn76AiB65B42Y2FPOBkAfq29ydUUKa9ZiCO74KM3hGuuTYDBNw==",
-  "notas": "CAFE: fecha con hora de emisión",
-  "fecha": "2026-12-07T16:38:21-05:00",
-  "commit": "f781e04"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1641-a911c21/tuvendor-ota-20261207.1641-a911c21.bundle",
+  "sha256": "814be3d8ff264355eb6a0de41f8916565bc3e300b2ad2efbe7c77a9a235bd7db",
+  "firma": "MEQCIFDu/qzwgoJYADsEgy1zhedSWwaZSfwbyqGjyZxI2bB9AiALulgZkjH/JSYeJdHDR0k9+jbT9bOyEahLkdujrQchWg==",
+  "notas": "Modal de Acciones compacto",
+  "fecha": "2026-12-07T16:41:24-05:00",
+  "commit": "a911c21"
 }
