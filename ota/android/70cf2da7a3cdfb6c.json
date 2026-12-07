@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1227-954d882",
+  "version": "20261207.1230-b8d5600",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1227-954d882/tuvendor-ota-20261207.1227-954d882.bundle",
-  "sha256": "26006bea5b946024d7d512fba880d091e7536c8dc5dca8c0486d6cb02774be2a",
-  "firma": "MEUCIHJTyeZG0Q/UWvOguxY5K3zTbNHLOy76ubA6Z1e1ouIpAiEAiYTVFmcXh5hLJmiGdW1/yT7e5K/LQcfjhqWXRapwVmI=",
-  "notas": "Ajustes e Impresoras con el mismo diseño que Administración",
-  "fecha": "2026-12-07T12:27:33-05:00",
-  "commit": "954d882"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1230-b8d5600/tuvendor-ota-20261207.1230-b8d5600.bundle",
+  "sha256": "72e9a573a238b9265be1d69bb7927a0bff20860cb5dab4f9ef3324cbed17b2f1",
+  "firma": "MEUCIADRjeX3sYHzIOwfwC/h9CGY8LG5GbkHT0hPbnNK4JNsAiEAy3Q4la+mNwOnppoj5ZBAComtv+sHpmCW0sshWOf4QTs=",
+  "notas": "Versión corta en el menú lateral",
+  "fecha": "2026-12-07T12:31:08-05:00",
+  "commit": "b8d5600"
 }
