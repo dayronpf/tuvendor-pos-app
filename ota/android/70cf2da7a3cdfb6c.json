@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1230-b8d5600",
+  "version": "20261207.1236-732e068",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1230-b8d5600/tuvendor-ota-20261207.1230-b8d5600.bundle",
-  "sha256": "72e9a573a238b9265be1d69bb7927a0bff20860cb5dab4f9ef3324cbed17b2f1",
-  "firma": "MEUCIADRjeX3sYHzIOwfwC/h9CGY8LG5GbkHT0hPbnNK4JNsAiEAy3Q4la+mNwOnppoj5ZBAComtv+sHpmCW0sshWOf4QTs=",
-  "notas": "Versión corta en el menú lateral",
-  "fecha": "2026-12-07T12:31:08-05:00",
-  "commit": "b8d5600"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1236-732e068/tuvendor-ota-20261207.1236-732e068.bundle",
+  "sha256": "df589d9b1c1003359a43a2628e68b22af2e956bfa1c8cb47432496eccb120be9",
+  "firma": "MEUCIQDLSnX928bad49PC8cPSwuDDd6gZgKqBWBR+/jXpgeaqgIgZj2Hx4MnVojWp1l4iIkIw1k+f305Z8yWvCh+7dAVsL8=",
+  "notas": "Ajustes en un solo menú y Vista en Planta",
+  "fecha": "2026-12-07T12:36:31-05:00",
+  "commit": "732e068"
 }
