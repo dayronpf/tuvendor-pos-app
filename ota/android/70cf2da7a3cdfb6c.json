@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1619-abf1ff3",
+  "version": "20261207.1635-94c3dbd",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1619-abf1ff3/tuvendor-ota-20261207.1619-abf1ff3.bundle",
-  "sha256": "1b7fc0923f4f2fafe3c4cb26d9d93d07f6953c728f80e178a055ef1b7f754bfc",
-  "firma": "MEUCIB+MQvgkz/GHSTpcDjt7baCaTyv/ZfqZYJQp1VROsiIdAiEAzY7PWYQJi3nmjXeBSD1bdB+gL9PB6BVCCcemmEtEmUU=",
-  "notas": "La vista previa de la factura muestra el QR; calendario más compacto",
-  "fecha": "2026-12-07T16:19:39-05:00",
-  "commit": "abf1ff3"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1635-94c3dbd/tuvendor-ota-20261207.1635-94c3dbd.bundle",
+  "sha256": "2e6f2f751fd0384a80abedd34560eae4e553d9ba16b9bb2cd3c3bb124d192c24",
+  "firma": "MEYCIQCQlm8ABM/4N88gxOCGic/OupxOrlQtNaPhICd4S1LwqQIhAP9Q3lrFAy2KBgEf5jSD1V79ir9pI/m2Z8mcPHviXj54",
+  "notas": "Ventas: botón Acciones; CAFE completo sin internet y en la nota de crédito",
+  "fecha": "2026-12-07T16:35:31-05:00",
+  "commit": "94c3dbd"
 }
