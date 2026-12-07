@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1112-6bd2f2e",
+  "version": "20261207.1202-df2e0d4",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1112-6bd2f2e/tuvendor-ota-20261207.1112-6bd2f2e.bundle",
-  "sha256": "4e96dea0d646a2c0a804775f3f1f221b2d400efcde525f21cb826067c48f8cdd",
-  "firma": "MEQCICqSKFKlyIPyh5EE41F3fvo82Ea7UCsL7lMMTUcZXEK6AiAlZJeHfbShV5mHjJ9tFIWE/zoMrtEPRAJNPks9d5BSIA==",
-  "notas": "Título de Administración centrado",
-  "fecha": "2026-12-07T11:13:12-05:00",
-  "commit": "6bd2f2e"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1202-df2e0d4/tuvendor-ota-20261207.1202-df2e0d4.bundle",
+  "sha256": "38a95b977eb9197076adf2bc40452b92e6b16cf50087ddcef96d87187985bcad",
+  "firma": "MEUCIGky/Kf2gRR7ShzgSArH0/cARAbu1kBFGxHUzFeutLJRAiEA4/7Tgnl9KJLhqfrM0h+CFnAKyGvrzVMfwXXOuieF0ks=",
+  "notas": "Pantallas estandarizadas: una fila de filtros y encabezado común",
+  "fecha": "2026-12-07T12:02:49-05:00",
+  "commit": "df2e0d4"
 }
