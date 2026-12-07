@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1635-94c3dbd",
+  "version": "20261207.1638-f781e04",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1635-94c3dbd/tuvendor-ota-20261207.1635-94c3dbd.bundle",
-  "sha256": "2e6f2f751fd0384a80abedd34560eae4e553d9ba16b9bb2cd3c3bb124d192c24",
-  "firma": "MEYCIQCQlm8ABM/4N88gxOCGic/OupxOrlQtNaPhICd4S1LwqQIhAP9Q3lrFAy2KBgEf5jSD1V79ir9pI/m2Z8mcPHviXj54",
-  "notas": "Ventas: botón Acciones; CAFE completo sin internet y en la nota de crédito",
-  "fecha": "2026-12-07T16:35:31-05:00",
-  "commit": "94c3dbd"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1638-f781e04/tuvendor-ota-20261207.1638-f781e04.bundle",
+  "sha256": "ee76729c65972d1dfa78fe999141521b9caedbc0b07f40b1acb2ec9289c6ffb0",
+  "firma": "MEQCIBroqvRFEtFyayxvjOplPuggzMAYlihQxTBAWgMkYn76AiB65B42Y2FPOBkAfq29ydUUKa9ZiCO74KM3hGuuTYDBNw==",
+  "notas": "CAFE: fecha con hora de emisión",
+  "fecha": "2026-12-07T16:38:21-05:00",
+  "commit": "f781e04"
 }
