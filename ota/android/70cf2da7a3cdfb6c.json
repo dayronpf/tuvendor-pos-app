@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1313-17dd04e",
+  "version": "20261207.1557-2d94808",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1313-17dd04e/tuvendor-ota-20261207.1313-17dd04e.bundle",
-  "sha256": "484fd2c9cb44be88fec74266fc24d3f3e7bdf50a19485a884c4844c911925d9c",
-  "firma": "MEUCIQDVW46NKn55wg7rKMhSANcYDs/bmWZBWQM+e5eXK5zrtgIgYQAeIg2WuIyQHVNkuz62d0imp10tOXNhz76j3UeCBTo=",
-  "notas": "Agente Factura Fácil: llamada directa al agente (sin el puente /ff)",
-  "fecha": "2026-12-07T13:13:41-05:00",
-  "commit": "17dd04e"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1557-2d94808/tuvendor-ota-20261207.1557-2d94808.bundle",
+  "sha256": "5cbdf46ef73089b2e452c43a3bb6bd1e1b7357a0ccdbbca10df714be2b187146",
+  "firma": "MEUCIClEtCEImXCh6RLxX0yGik8yffKQj9ySjA5K6TdbQWrIAiEAvYw9Jfe6fUZDV9Z0W3XM/UCQD38C9fOTZUFX97tJ+jc=",
+  "notas": "Impresoras: hoja de editar completa y sin abrirse detrás de Administración",
+  "fecha": "2026-12-07T15:57:57-05:00",
+  "commit": "2d94808"
 }
