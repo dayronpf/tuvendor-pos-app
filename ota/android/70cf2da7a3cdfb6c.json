@@ -1,10 +1,10 @@
 {
-  "version": "20261208.2348-a2040ee",
+  "version": "20261209.0001-3abf31d",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261208.2348-a2040ee/tuvendor-ota-20261208.2348-a2040ee.bundle",
-  "sha256": "3c6f8233467f2f6481ad128cf7b6704e86ec3d3030250821d39b6e768c60e281",
-  "firma": "MEQCIHcUCPjuqFCKtH4n1SeNwsD4QBMqFGp+JGDxUhwmGHe9AiAP5y3Vaye9qerCcnD43FkM6OdhRaRGIwbB1/KQw/DpcQ==",
-  "notas": "Administración › Usuarios: editar, activar o desactivar, cambiar contraseña, eliminar y entrar como, con los permisos del ERP",
-  "fecha": "2026-12-08T23:48:50-05:00",
-  "commit": "a2040ee"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0001-3abf31d/tuvendor-ota-20261209.0001-3abf31d.bundle",
+  "sha256": "c24305778cf9d517b5c9cde5a49f600ccc8929c83e0774fd2d5326d6e523545c",
+  "firma": "MEUCICETuVNDf6s/sltDikoRgA0Ha0lspCig6sd0DWdJGjjMAiEAxab3ou/usqLp1L4gcTM/DO7+UWZKkB8YfgZ6EFBpZO8=",
+  "notas": "Usuarios: crear usuarios, elegir a qué sucursales pertenecen, PIN de salonero, estado Activo/Inactivo más claro y lista en páginas",
+  "fecha": "2026-12-09T00:01:14-05:00",
+  "commit": "3abf31d"
 }
