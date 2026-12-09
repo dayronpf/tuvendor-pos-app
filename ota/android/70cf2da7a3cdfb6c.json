@@ -1,10 +1,10 @@
 {
-  "version": "20261209.0122-c4e80de",
+  "version": "20261209.0125-c83cbcc",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0122-c4e80de/tuvendor-ota-20261209.0122-c4e80de.bundle",
-  "sha256": "ea5e5b39f9a4ca1a9288d98408e055c8068bb84c8fc3d6a1847608eb314fc154",
-  "firma": "MEYCIQCpAHtEBMyhg6w2Wcq68bPx/5Da7FOafWqQxqJggSA5aQIhAIP6AFFSiYRtY707Z6s8IkinW68rLDx1P/FD/qK6axIE",
-  "notas": "Categorías del POS a pantalla completa con subcategorías",
-  "fecha": "2026-12-09T01:23:15-05:00",
-  "commit": "c4e80de"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0125-c83cbcc/tuvendor-ota-20261209.0125-c83cbcc.bundle",
+  "sha256": "67c62aa8b8f816ee170a80293c8e5d47552c45dd6c2664eae467df0538ea1fe5",
+  "firma": "MEUCIETEyh8WZ/JVBfHVeNoWxP4i4kEJ9URIF7cInKx1luIzAiEA8Xm6/RriuITdq11X3xeTNKP/2zqHgZa5f8W763ADuXQ=",
+  "notas": "Categorías sin franja vacía arriba",
+  "fecha": "2026-12-09T01:26:01-05:00",
+  "commit": "c83cbcc"
 }
