@@ -1,10 +1,10 @@
 {
-  "version": "20261209.0128-bb28cdb",
+  "version": "20261209.0136-bb28cdb",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0128-bb28cdb/tuvendor-ota-20261209.0128-bb28cdb.bundle",
-  "sha256": "89c1bfda83b30292020a3cc9864f64cd54f79469cc13604d6019595ad1f297b7",
-  "firma": "MEQCIFRhBULwLIafYkLtq4dWrWIZZB9SsS9GwpQ2Pe7EAX78AiByypYwxQnrndjyFd4n9Uao5qbTW3DsGmKcZ25nYwme/Q==",
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0136-bb28cdb/tuvendor-ota-20261209.0136-bb28cdb.bundle",
+  "sha256": "9ca6e2cf6cd910883d6f75a74f341a528d57a51564bd08fe3daa896b602640f5",
+  "firma": "MEUCIQCi4k8fHqeO2FsWsbs5pbYsE5JjRW2dTu5WBGdWEw7yIgIgEw9+RAogDv78ptuYXfHTUiTEp1ZwLyuGcua7qsjbzB0=",
   "notas": "Categorías más chicas, 6x6 en tablet",
-  "fecha": "2026-12-09T01:28:34-05:00",
+  "fecha": "2026-12-09T01:36:44-05:00",
   "commit": "bb28cdb"
 }
