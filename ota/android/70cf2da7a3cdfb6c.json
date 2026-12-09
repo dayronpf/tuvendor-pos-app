@@ -1,10 +1,10 @@
 {
-  "version": "20261208.2129-7584bb5",
+  "version": "20261208.2235-5f2a7af",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261208.2129-7584bb5/tuvendor-ota-20261208.2129-7584bb5.bundle",
-  "sha256": "7eef1f19eb73a8d131db5a7d76f8acee49f2e4847489e4047a875ee6ebdb8016",
-  "firma": "MEUCIBi/FueWo9plWca5UbXTOuquBTwzo6CGnYjCLZ6351bNAiEA8CTUYysjZRRVes1LfZX2SRu+u9J7A2a9oLSNza3WPHw=",
-  "notas": "FE en línea: factura tardía y avisos",
-  "fecha": "2026-12-08T21:30:11-05:00",
-  "commit": "7584bb5"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261208.2235-5f2a7af/tuvendor-ota-20261208.2235-5f2a7af.bundle",
+  "sha256": "4d664c50a53962134157eb081b9b2fb74e5c7e6521c12ae0869175ee2c4ca220",
+  "firma": "MEQCIAJpIQ+o67Dqtd1AGQoreV+iqmroy8GbaxgTvSyNqNWFAiABCevBAbtuHaLh307eCa/h/Dc5+Bmn0wYM7y/dMlyfig==",
+  "notas": "al cambiar de sucursal el ticket queda limpio (la mesa abierta desde la planta se colaba en la venta de la otra sucursal)",
+  "fecha": "2026-12-08T22:35:57-05:00",
+  "commit": "5f2a7af"
 }
