@@ -1,10 +1,10 @@
 {
-  "version": "20261209.0106-393e64e",
+  "version": "20261209.0122-c4e80de",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0106-393e64e/tuvendor-ota-20261209.0106-393e64e.bundle",
-  "sha256": "3af2b9cf7f747f3f9384c99b73e46011b53a1dbbb420d632000e5ecd86c17d57",
-  "firma": "MEYCIQCgUCJb6elcKzZ+YTss+tTJZHyIq1mA9+uOJ5QNEiz8oAIhALX0rRkrsqtTcORbPPVoIwaEwN4e/VOPcl6V62UiPvNP",
-  "notas": "Producto con extras siempre pasa por el modal",
-  "fecha": "2026-12-09T01:07:09-05:00",
-  "commit": "393e64e"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0122-c4e80de/tuvendor-ota-20261209.0122-c4e80de.bundle",
+  "sha256": "ea5e5b39f9a4ca1a9288d98408e055c8068bb84c8fc3d6a1847608eb314fc154",
+  "firma": "MEYCIQCpAHtEBMyhg6w2Wcq68bPx/5Da7FOafWqQxqJggSA5aQIhAIP6AFFSiYRtY707Z6s8IkinW68rLDx1P/FD/qK6axIE",
+  "notas": "Categorías del POS a pantalla completa con subcategorías",
+  "fecha": "2026-12-09T01:23:15-05:00",
+  "commit": "c4e80de"
 }
