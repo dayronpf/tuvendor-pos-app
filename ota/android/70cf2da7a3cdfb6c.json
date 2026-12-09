@@ -1,10 +1,10 @@
 {
-  "version": "20261208.2235-5f2a7af",
+  "version": "20261208.2240-d532bb4",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261208.2235-5f2a7af/tuvendor-ota-20261208.2235-5f2a7af.bundle",
-  "sha256": "4d664c50a53962134157eb081b9b2fb74e5c7e6521c12ae0869175ee2c4ca220",
-  "firma": "MEQCIAJpIQ+o67Dqtd1AGQoreV+iqmroy8GbaxgTvSyNqNWFAiABCevBAbtuHaLh307eCa/h/Dc5+Bmn0wYM7y/dMlyfig==",
-  "notas": "al cambiar de sucursal el ticket queda limpio (la mesa abierta desde la planta se colaba en la venta de la otra sucursal)",
-  "fecha": "2026-12-08T22:35:57-05:00",
-  "commit": "5f2a7af"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261208.2240-d532bb4/tuvendor-ota-20261208.2240-d532bb4.bundle",
+  "sha256": "3ff67bb8186d406e5d22fe64cba1999954cd37d8df8877417d5462086916c413",
+  "firma": "MEQCIBfIimPTKoOpEy+javTCa0NuZKN3QSwESvZECvzFofV3AiAQd2FkLY8+7SbtbpNIkbBjqDX9MlO2Y7ck/lyKFnVJvg==",
+  "notas": "la venta nunca lleva una mesa de otra sucursal (la predeterminada de la anterior se colaba al cambiar de sucursal)",
+  "fecha": "2026-12-08T22:40:39-05:00",
+  "commit": "d532bb4"
 }
