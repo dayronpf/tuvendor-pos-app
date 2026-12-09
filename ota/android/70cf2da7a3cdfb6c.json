@@ -1,10 +1,10 @@
 {
-  "version": "20261209.0015-789972f",
+  "version": "20261209.0042-5396cb4",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0015-789972f/tuvendor-ota-20261209.0015-789972f.bundle",
-  "sha256": "4b6834f7039fbd8adb560116b6158ebcb06243090a5bfc7f2ddc99a9442d4b09",
-  "firma": "MEUCIQD2Q+6Kh/xytl2p2EEMpQ+b2cQFU6XNIOtLn4+4hI8yzQIgWTkOz2L+t/jRNVZxvyEs1gNYWNlrkpd4k4OS2gbK1xk=",
-  "notas": "Administración ordenada: Usuarios, Productos, Ventas y Reportes (Cierre de caja dentro de Reportes); Usuarios con sucursales y crear usuarios",
-  "fecha": "2026-12-09T00:15:28-05:00",
-  "commit": "789972f"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0042-5396cb4/tuvendor-ota-20261209.0042-5396cb4.bundle",
+  "sha256": "9180e22bbce0f60cadc00101c2156119e24fa7124ec54209921e16b50c79fc98",
+  "firma": "MEQCIEgf/s+P0uKhkYNflurQl9yD4eH0uMkkJHiO6dHQuJzPAiApWmDQ4qz3ncye1/3HadXRpbRm6k8P/PuI9YyxGPtqfw==",
+  "notas": "Extras con reglas por grupo, plegables y contador",
+  "fecha": "2026-12-09T00:42:25-05:00",
+  "commit": "5396cb4"
 }
