@@ -1,10 +1,10 @@
 {
-  "version": "20261208.2310-4455cfd",
+  "version": "20261208.2348-a2040ee",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261208.2310-4455cfd/tuvendor-ota-20261208.2310-4455cfd.bundle",
-  "sha256": "46cdc8d3dfd8b49355c256b2f39bb078db204ed800c9d55e02734590ed6bafea",
-  "firma": "MEYCIQD1kAmF58r8mDyOa7Reyfu2oFYyVTBO2WVTR0/MCKdJcQIhAPoPUsEq6QLMSvYKo2MrLItf4SUREiYK+DpNveJ2oMtM",
-  "notas": "el POS queda fijo en la sucursal de la caja (propia o enlazada), como la web, y el enlace se guarda para seguir sin internet",
-  "fecha": "2026-12-08T23:10:18-05:00",
-  "commit": "4455cfd"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261208.2348-a2040ee/tuvendor-ota-20261208.2348-a2040ee.bundle",
+  "sha256": "3c6f8233467f2f6481ad128cf7b6704e86ec3d3030250821d39b6e768c60e281",
+  "firma": "MEQCIHcUCPjuqFCKtH4n1SeNwsD4QBMqFGp+JGDxUhwmGHe9AiAP5y3Vaye9qerCcnD43FkM6OdhRaRGIwbB1/KQw/DpcQ==",
+  "notas": "Administración › Usuarios: editar, activar o desactivar, cambiar contraseña, eliminar y entrar como, con los permisos del ERP",
+  "fecha": "2026-12-08T23:48:50-05:00",
+  "commit": "a2040ee"
 }
