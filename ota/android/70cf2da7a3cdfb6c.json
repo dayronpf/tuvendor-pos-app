@@ -1,10 +1,10 @@
 {
-  "version": "20261209.0005-cb90df9",
+  "version": "20261209.0015-789972f",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0005-cb90df9/tuvendor-ota-20261209.0005-cb90df9.bundle",
-  "sha256": "cf3b113c6734bff23528c192b2a5d64a11b40198e2934a9caf199ad10c55c0b9",
-  "firma": "MEQCIGB3bSCC9DjD+tn72IbGr4Ds58I6wnUSQ0aKuokRqkxGAiB5LQDUaLe6Nly+dn/gFpPrvSL1zsQBUa6Dg6DUcNKGvw==",
-  "notas": "Usuarios: crear usuarios, elegir a qué sucursales pertenecen, PIN de salonero, estado Activo/Inactivo más claro y lista en páginas",
-  "fecha": "2026-12-09T00:05:22-05:00",
-  "commit": "cb90df9"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0015-789972f/tuvendor-ota-20261209.0015-789972f.bundle",
+  "sha256": "4b6834f7039fbd8adb560116b6158ebcb06243090a5bfc7f2ddc99a9442d4b09",
+  "firma": "MEUCIQD2Q+6Kh/xytl2p2EEMpQ+b2cQFU6XNIOtLn4+4hI8yzQIgWTkOz2L+t/jRNVZxvyEs1gNYWNlrkpd4k4OS2gbK1xk=",
+  "notas": "Administración ordenada: Usuarios, Productos, Ventas y Reportes (Cierre de caja dentro de Reportes); Usuarios con sucursales y crear usuarios",
+  "fecha": "2026-12-09T00:15:28-05:00",
+  "commit": "789972f"
 }
