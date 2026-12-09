@@ -1,10 +1,10 @@
 {
-  "version": "20261209.0042-5396cb4",
+  "version": "20261209.0106-393e64e",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0042-5396cb4/tuvendor-ota-20261209.0042-5396cb4.bundle",
-  "sha256": "9180e22bbce0f60cadc00101c2156119e24fa7124ec54209921e16b50c79fc98",
-  "firma": "MEQCIEgf/s+P0uKhkYNflurQl9yD4eH0uMkkJHiO6dHQuJzPAiApWmDQ4qz3ncye1/3HadXRpbRm6k8P/PuI9YyxGPtqfw==",
-  "notas": "Extras con reglas por grupo, plegables y contador",
-  "fecha": "2026-12-09T00:42:25-05:00",
-  "commit": "5396cb4"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0106-393e64e/tuvendor-ota-20261209.0106-393e64e.bundle",
+  "sha256": "3af2b9cf7f747f3f9384c99b73e46011b53a1dbbb420d632000e5ecd86c17d57",
+  "firma": "MEYCIQCgUCJb6elcKzZ+YTss+tTJZHyIq1mA9+uOJ5QNEiz8oAIhALX0rRkrsqtTcORbPPVoIwaEwN4e/VOPcl6V62UiPvNP",
+  "notas": "Producto con extras siempre pasa por el modal",
+  "fecha": "2026-12-09T01:07:09-05:00",
+  "commit": "393e64e"
 }
