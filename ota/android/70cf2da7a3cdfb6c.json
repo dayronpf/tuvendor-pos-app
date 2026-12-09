@@ -1,10 +1,10 @@
 {
-  "version": "20261207.1641-a911c21",
+  "version": "20261208.2129-7584bb5",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261207.1641-a911c21/tuvendor-ota-20261207.1641-a911c21.bundle",
-  "sha256": "814be3d8ff264355eb6a0de41f8916565bc3e300b2ad2efbe7c77a9a235bd7db",
-  "firma": "MEQCIFDu/qzwgoJYADsEgy1zhedSWwaZSfwbyqGjyZxI2bB9AiALulgZkjH/JSYeJdHDR0k9+jbT9bOyEahLkdujrQchWg==",
-  "notas": "Modal de Acciones compacto",
-  "fecha": "2026-12-07T16:41:24-05:00",
-  "commit": "a911c21"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261208.2129-7584bb5/tuvendor-ota-20261208.2129-7584bb5.bundle",
+  "sha256": "7eef1f19eb73a8d131db5a7d76f8acee49f2e4847489e4047a875ee6ebdb8016",
+  "firma": "MEUCIBi/FueWo9plWca5UbXTOuquBTwzo6CGnYjCLZ6351bNAiEA8CTUYysjZRRVes1LfZX2SRu+u9J7A2a9oLSNza3WPHw=",
+  "notas": "FE en línea: factura tardía y avisos",
+  "fecha": "2026-12-08T21:30:11-05:00",
+  "commit": "7584bb5"
 }
