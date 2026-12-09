@@ -1,10 +1,10 @@
 {
-  "version": "20261208.2240-d532bb4",
+  "version": "20261208.2310-4455cfd",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261208.2240-d532bb4/tuvendor-ota-20261208.2240-d532bb4.bundle",
-  "sha256": "3ff67bb8186d406e5d22fe64cba1999954cd37d8df8877417d5462086916c413",
-  "firma": "MEQCIBfIimPTKoOpEy+javTCa0NuZKN3QSwESvZECvzFofV3AiAQd2FkLY8+7SbtbpNIkbBjqDX9MlO2Y7ck/lyKFnVJvg==",
-  "notas": "la venta nunca lleva una mesa de otra sucursal (la predeterminada de la anterior se colaba al cambiar de sucursal)",
-  "fecha": "2026-12-08T22:40:39-05:00",
-  "commit": "d532bb4"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261208.2310-4455cfd/tuvendor-ota-20261208.2310-4455cfd.bundle",
+  "sha256": "46cdc8d3dfd8b49355c256b2f39bb078db204ed800c9d55e02734590ed6bafea",
+  "firma": "MEYCIQD1kAmF58r8mDyOa7Reyfu2oFYyVTBO2WVTR0/MCKdJcQIhAPoPUsEq6QLMSvYKo2MrLItf4SUREiYK+DpNveJ2oMtM",
+  "notas": "el POS queda fijo en la sucursal de la caja (propia o enlazada), como la web, y el enlace se guarda para seguir sin internet",
+  "fecha": "2026-12-08T23:10:18-05:00",
+  "commit": "4455cfd"
 }
