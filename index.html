@@ -28,6 +28,9 @@
   .novedades { background:#fff; border:1px solid var(--borde); border-radius:14px; padding:14px 18px; white-space:pre-line; font-size:15px; }
   .pie { margin-top:32px; font-size:13px; color:var(--suave); text-align:center; }
   a { color:var(--azul); }
+  .qr { margin:22px auto 0; padding-top:18px; border-top:1px solid var(--borde); }
+  .qr img { width:200px; height:200px; display:block; margin:0 auto; image-rendering:pixelated; }
+  .qr p { margin:8px 0 0; font-size:14px; color:var(--suave); }
 </style>
 </head>
 <body>
@@ -40,6 +43,10 @@
     <div class="botones" id="botones">
       <a class="boton" id="android" href="https://github.com/dayronpf/tuvendor-pos-app/releases/latest/download/tuvendor-pos.apk">Descargar para Android<span class="peso" id="peso-android">tuvendor-pos.apk</span></a>
       <a class="boton segundo" id="windows" href="https://github.com/dayronpf/tuvendor-pos-app/releases/latest/download/tuvendor-pos-windows.exe">Descargar para Windows<span class="peso" id="peso-windows">tuvendor-pos-windows.exe</span></a>
+    </div>
+    <div class="qr" id="qr">
+      <img src="img/qr-android.svg" alt="QR para descargar TuVendor POS para Android">
+      <p>Escanee con la tablet o el teléfono para descargar la app de Android</p>
     </div>
   </div>
 
@@ -71,6 +78,8 @@
   </div>
 </main>
 <script>
+  // En la misma tablet o teléfono Android el QR sobra: basta el botón.
+  if (/Android/i.test(navigator.userAgent)) document.getElementById('qr').hidden = true;
   // En una computadora con Windows, el botón de Windows va primero.
   if (/Windows NT/i.test(navigator.userAgent)) {
     var b = document.getElementById('botones'), w = document.getElementById('windows'), a = document.getElementById('android');
