@@ -1,10 +1,10 @@
 {
-  "version": "20261215.1745-1.0.24-2be4ecb",
+  "version": "20261215.1758-1.0.25-1001871",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1745-1.0.24-2be4ecb/tuvendor-ota-20261215.1745-1.0.24-2be4ecb.bundle",
-  "sha256": "8b52ecf06b18d492198494c36671ae9c4a60158adf3214d2cf71bd7e800d098e",
-  "firma": "MEUCIQC109iw1lq4yKcJXaFjquKPp9in7xoL3oRpbdGQJ3oEKAIgafEWZYi+w3RipJoGkIs3XxpBSOepovekgenoQtsSxYY=",
-  "notas": "Aviso discreto de productos sin impresora de comanda",
-  "fecha": "2026-12-15T17:45:34-05:00",
-  "commit": "2be4ecb"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1758-1.0.25-1001871/tuvendor-ota-20261215.1758-1.0.25-1001871.bundle",
+  "sha256": "8cd4078f9db3a6dff3f77b713a29f9eef78bd890c139ac768057192c99918f62",
+  "firma": "MEQCIGCQvt2ZxwRafLRwteaCSA17jnHhq5KDir3W1rqBtydAAiA+CkSN5nZYgBmXL+G9/bn1kjxsoHh5L5EY0w2tajipYQ==",
+  "notas": "Aviso de comanda: baja la configuración de categorías",
+  "fecha": "2026-12-15T17:58:16-05:00",
+  "commit": "1001871"
 }
