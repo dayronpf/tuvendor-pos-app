@@ -1,10 +1,10 @@
 {
-  "version": "20261209.0202-507e564",
+  "version": "20261215.1613-a9caa06",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261209.0202-507e564/tuvendor-ota-20261209.0202-507e564.bundle",
-  "sha256": "a953e4089723bdb3788c1fd479a74acc4201d164a0b7bc70a6abb904f9aac657",
-  "firma": "MEUCID6E8AczWV5L1oExqj3iWj67jEvMpu/bQC6aFWgbdBqUAiEA3aRtKbCpkTtCrqBwEfWpcpDOg7IcHj2T1q8jc0pUVNk=",
-  "notas": "Telemetría reforzada: errores agrupados y más contexto",
-  "fecha": "2026-12-09T02:02:32-05:00",
-  "commit": "507e564"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1613-a9caa06/tuvendor-ota-20261215.1613-a9caa06.bundle",
+  "sha256": "35969246f0ada0e6926dfefa3f880727e58993b2c512bbecd20abf2a450e1ea2",
+  "firma": "MEYCIQC/tpVP/tsofDeEu0pqOyhz00iHJE7wl0l4zesjW/6sXwIhANqI4H48gAgsEHqaUcZwWZpvgN8cvJzAAXBHJG1WyjAu",
+  "notas": "Categorías al entrar a cada mesa",
+  "fecha": "2026-12-15T16:14:06-05:00",
+  "commit": "a9caa06"
 }
