@@ -1,10 +1,10 @@
 {
-  "version": "20261215.1631-d9ffa62",
+  "version": "20261215.1704-c6c5325",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1631-d9ffa62/tuvendor-ota-20261215.1631-d9ffa62.bundle",
-  "sha256": "7a31d19f18ee91ec6acbc43aec4f8f8dfe16b5cdd6ef83f2ddee1f5bbc20626a",
-  "firma": "MEUCIGDq8zUmAAf81RIJxE8IM5A6uo4sb3mgBLrB0/brCowqAiEA9Tv3iezruMudnXubiY3QzfUhNvuAC7NdVRw09s2xLfA=",
-  "notas": "Categorías antes que el POS y animación de carga",
-  "fecha": "2026-12-15T16:31:37-05:00",
-  "commit": "d9ffa62"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1704-c6c5325/tuvendor-ota-20261215.1704-c6c5325.bundle",
+  "sha256": "86e603b07e5ef46b2037527448046ca4ab7a8fa8d2dc34ecba88f3953b5dfe7c",
+  "firma": "MEUCIEEI2MjhNoIQsyf/7ks7q4HHqMx+3f13cuTY/WUg2Q5YAiEArv9ZOxNvu/NElKzwaZ93mSt/z4rYnaer4gLL8r5A5Es=",
+  "notas": "Menú de impresión con nombres completos y título de la sección",
+  "fecha": "2026-12-15T17:04:27-05:00",
+  "commit": "c6c5325"
 }
