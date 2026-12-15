@@ -1,10 +1,10 @@
 {
-  "version": "20261215.1730-1.0.23-abc04af",
+  "version": "20261215.1745-1.0.24-2be4ecb",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1730-1.0.23-abc04af/tuvendor-ota-20261215.1730-1.0.23-abc04af.bundle",
-  "sha256": "19efa5dad03cad3b98782eb98266f80de02dbc5ca4ce1a034a7c1c6e27119512",
-  "firma": "MEYCIQDGc28xXk9dRymRYoRy82+JbpaJfmX/NMDb1gSvZ5ZOIQIhAKz1Sp452IoDaCDUWUaMDdxfVqWkPA7DaXY5mDkpxz5U",
-  "notas": "Número de versión que sube con cada actualización",
-  "fecha": "2026-12-15T17:30:13-05:00",
-  "commit": "abc04af"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1745-1.0.24-2be4ecb/tuvendor-ota-20261215.1745-1.0.24-2be4ecb.bundle",
+  "sha256": "8b52ecf06b18d492198494c36671ae9c4a60158adf3214d2cf71bd7e800d098e",
+  "firma": "MEUCIQC109iw1lq4yKcJXaFjquKPp9in7xoL3oRpbdGQJ3oEKAIgafEWZYi+w3RipJoGkIs3XxpBSOepovekgenoQtsSxYY=",
+  "notas": "Aviso discreto de productos sin impresora de comanda",
+  "fecha": "2026-12-15T17:45:34-05:00",
+  "commit": "2be4ecb"
 }
