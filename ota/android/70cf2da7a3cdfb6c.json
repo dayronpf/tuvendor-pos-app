@@ -1,10 +1,10 @@
 {
-  "version": "20261215.1613-a9caa06",
+  "version": "20261215.1621-40d059d",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1613-a9caa06/tuvendor-ota-20261215.1613-a9caa06.bundle",
-  "sha256": "35969246f0ada0e6926dfefa3f880727e58993b2c512bbecd20abf2a450e1ea2",
-  "firma": "MEYCIQC/tpVP/tsofDeEu0pqOyhz00iHJE7wl0l4zesjW/6sXwIhANqI4H48gAgsEHqaUcZwWZpvgN8cvJzAAXBHJG1WyjAu",
-  "notas": "Categorías al entrar a cada mesa",
-  "fecha": "2026-12-15T16:14:06-05:00",
-  "commit": "a9caa06"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1621-40d059d/tuvendor-ota-20261215.1621-40d059d.bundle",
+  "sha256": "96001c4acb3f04451efe57190ff4433df03072e2ac95fd9b96d8638a8766903b",
+  "firma": "MEUCIB4YVNTPwCMTXaNLOAZ20Op+GX7aXS1kUE7cZ8JEKtpsAiEAvdImqZOgGUMRFzaxVuoYH/L+Ar5vKREgDcepSJ8j1qY=",
+  "notas": "POS: cargando, catálogo en memoria y categorías primero",
+  "fecha": "2026-12-15T16:21:19-05:00",
+  "commit": "40d059d"
 }
