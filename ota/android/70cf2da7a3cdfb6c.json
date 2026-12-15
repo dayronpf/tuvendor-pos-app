@@ -1,10 +1,10 @@
 {
-  "version": "20261215.1758-1.0.25-1001871",
+  "version": "20261215.1809-1.0.26-be05dea",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1758-1.0.25-1001871/tuvendor-ota-20261215.1758-1.0.25-1001871.bundle",
-  "sha256": "8cd4078f9db3a6dff3f77b713a29f9eef78bd890c139ac768057192c99918f62",
-  "firma": "MEQCIGCQvt2ZxwRafLRwteaCSA17jnHhq5KDir3W1rqBtydAAiA+CkSN5nZYgBmXL+G9/bn1kjxsoHh5L5EY0w2tajipYQ==",
-  "notas": "Aviso de comanda: baja la configuración de categorías",
-  "fecha": "2026-12-15T17:58:16-05:00",
-  "commit": "1001871"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1809-1.0.26-be05dea/tuvendor-ota-20261215.1809-1.0.26-be05dea.bundle",
+  "sha256": "9ad59206247ca8a8f38c4bba70aad07cefaae0f889b9ff8cd26ed4481edc472d",
+  "firma": "MEUCIQDL7HuBreqid7IbKvojpR7A6CImU2364eSLY+K/6N6vUAIgBUC6IUHyJpHwrftEwE3yH6qx7KWOXQWi5hDYc9XZ4uA=",
+  "notas": "Aviso de comanda con lo que confirma el servidor",
+  "fecha": "2026-12-15T18:09:37-05:00",
+  "commit": "be05dea"
 }
