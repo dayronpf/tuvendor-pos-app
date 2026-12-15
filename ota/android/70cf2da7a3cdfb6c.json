@@ -1,10 +1,10 @@
 {
-  "version": "20261215.1704-c6c5325",
+  "version": "20261215.1730-1.0.23-abc04af",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1704-c6c5325/tuvendor-ota-20261215.1704-c6c5325.bundle",
-  "sha256": "86e603b07e5ef46b2037527448046ca4ab7a8fa8d2dc34ecba88f3953b5dfe7c",
-  "firma": "MEUCIEEI2MjhNoIQsyf/7ks7q4HHqMx+3f13cuTY/WUg2Q5YAiEArv9ZOxNvu/NElKzwaZ93mSt/z4rYnaer4gLL8r5A5Es=",
-  "notas": "Menú de impresión con nombres completos y título de la sección",
-  "fecha": "2026-12-15T17:04:27-05:00",
-  "commit": "c6c5325"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1730-1.0.23-abc04af/tuvendor-ota-20261215.1730-1.0.23-abc04af.bundle",
+  "sha256": "19efa5dad03cad3b98782eb98266f80de02dbc5ca4ce1a034a7c1c6e27119512",
+  "firma": "MEYCIQDGc28xXk9dRymRYoRy82+JbpaJfmX/NMDb1gSvZ5ZOIQIhAKz1Sp452IoDaCDUWUaMDdxfVqWkPA7DaXY5mDkpxz5U",
+  "notas": "Número de versión que sube con cada actualización",
+  "fecha": "2026-12-15T17:30:13-05:00",
+  "commit": "abc04af"
 }
