@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1801-1.0.40-a51ac0c",
+  "version": "20261216.1803-1.0.41-dc94142",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1801-1.0.40-a51ac0c/tuvendor-ota-20261216.1801-1.0.40-a51ac0c.bundle",
-  "sha256": "f9f6673d9474ea99846f6a5231fa50ef56b03236ed9f01ff731dff72989bfe7c",
-  "firma": "MEYCIQDNd914g3SfVF8JeNh7MHhvbacJZ4vTRKvauzW0Vk3dyAIhAMgnbN6cuuW26OgZkMJHsz9VW3VutbeFAWn9zP1tSdPT",
-  "notas": "Impresoras: aviso de impresora en otra red",
-  "fecha": "2026-12-16T18:01:38-05:00",
-  "commit": "a51ac0c"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1803-1.0.41-dc94142/tuvendor-ota-20261216.1803-1.0.41-dc94142.bundle",
+  "sha256": "ad2ab97c2dadf503c81fa23e5b1425974a9bf2ecce7e9fec9cc4d64bd3860047",
+  "firma": "MEQCIBzKIhe8j7H2ZLrfmgkWvVMnscVClvofIdBS7/XVa3HEAiBCQO6xf7lTtG+O+eYPq6yEX3Zd9MrGOfaEQ3r72Ya4gQ==",
+  "notas": "Editor de impresora más claro",
+  "fecha": "2026-12-16T18:04:10-05:00",
+  "commit": "dc94142"
 }
