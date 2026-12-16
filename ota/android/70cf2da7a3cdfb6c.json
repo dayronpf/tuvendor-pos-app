@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1636-1.0.37-09f0467",
+  "version": "20261216.1641-1.0.38-d6f6658",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1636-1.0.37-09f0467/tuvendor-ota-20261216.1636-1.0.37-09f0467.bundle",
-  "sha256": "3b88bba018cfbf84b39158c48cf19a177f73ab4bce4947d4a3032639b7e4dc29",
-  "firma": "MEUCIDn0b73uSt96n8GXarJBOW4/kup6DtXxbUuXeelU+czVAiEA0kZJg6bqmMzgLv/aGBt3iqwigQ278+2/zutiNKAfz9M=",
-  "notas": "Papel y servidor de impresión más claro",
-  "fecha": "2026-12-16T16:36:18-05:00",
-  "commit": "09f0467"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1641-1.0.38-d6f6658/tuvendor-ota-20261216.1641-1.0.38-d6f6658.bundle",
+  "sha256": "79be283bca29d3e181f6ef4b795ea4c756eecd5be2c76fb2c0a2a1335e090985",
+  "firma": "MEUCIQDKokUuMs2hvQD/zSImEwoKf6LC7ucNJGCsq7E8RlafKQIgUTmkizCbAqdmbyPCvTc/P85vDx93VODyNt0mjinpYoI=",
+  "notas": "Servidor de impresión: no se apaga al recibir de otros equipos",
+  "fecha": "2026-12-16T16:41:21-05:00",
+  "commit": "d6f6658"
 }
