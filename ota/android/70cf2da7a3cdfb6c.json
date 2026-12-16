@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1504-1.0.27-be05dea",
+  "version": "20261216.1511-1.0.28-bebdeff",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1504-1.0.27-be05dea/tuvendor-ota-20261216.1504-1.0.27-be05dea.bundle",
-  "sha256": "1ec78bf0317c6768344958e4e0d6060520411d795770fbe98d7aeaca6afa8e14",
-  "firma": "MEYCIQDs26Oa1hdo3f7CAVUngAE1lb6Gl9uBeC2mQihrtpF6MwIhAOZ44LGaR3hUU9K7dB8ImgXt+qSCuek1vN0ODTgb3V+7",
-  "notas": "Mismo código del APK 1.0.27",
-  "fecha": "2026-12-16T15:04:58-05:00",
-  "commit": "be05dea"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1511-1.0.28-bebdeff/tuvendor-ota-20261216.1511-1.0.28-bebdeff.bundle",
+  "sha256": "620c186d7aeb64026d922c057b1bf5d14ab8ad0caffcd06daf60fd560faabaf1",
+  "firma": "MEUCIQCUaLkR6CvrnzHHWY/54qKP4KUcJ2umtk+Z0TkJ1LlqSQIgY5bA52FHHvEuRVFM5DKshIo931nkASDWIRLYe1cxmoU=",
+  "notas": "Código de caja del Agente Factura Fácil por equipo",
+  "fecha": "2026-12-16T15:11:58-05:00",
+  "commit": "bebdeff"
 }
