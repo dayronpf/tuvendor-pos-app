@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1630-1.0.36-ee2a1d6",
+  "version": "20261216.1636-1.0.37-09f0467",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1630-1.0.36-ee2a1d6/tuvendor-ota-20261216.1630-1.0.36-ee2a1d6.bundle",
-  "sha256": "aad825bca5b323fd243ccf362e436c98ac0f8de8964d0ded40f1fe519f7a82d7",
-  "firma": "MEYCIQC21SZJXMu9RNOg2zygCsnxt+0SNfWBT8VV61/QxNxTmQIhAM34Ym37YITBmnwBb9C2Gbgp44mnoP6yRftltGpU2BDo",
-  "notas": "Agente Factura Fácil: etiquetas completas en vertical",
-  "fecha": "2026-12-16T16:30:12-05:00",
-  "commit": "ee2a1d6"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1636-1.0.37-09f0467/tuvendor-ota-20261216.1636-1.0.37-09f0467.bundle",
+  "sha256": "3b88bba018cfbf84b39158c48cf19a177f73ab4bce4947d4a3032639b7e4dc29",
+  "firma": "MEUCIDn0b73uSt96n8GXarJBOW4/kup6DtXxbUuXeelU+czVAiEA0kZJg6bqmMzgLv/aGBt3iqwigQ278+2/zutiNKAfz9M=",
+  "notas": "Papel y servidor de impresión más claro",
+  "fecha": "2026-12-16T16:36:18-05:00",
+  "commit": "09f0467"
 }
