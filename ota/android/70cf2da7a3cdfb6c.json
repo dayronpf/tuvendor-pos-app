@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1511-1.0.28-bebdeff",
+  "version": "20261216.1529-1.0.29-d36790e",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1511-1.0.28-bebdeff/tuvendor-ota-20261216.1511-1.0.28-bebdeff.bundle",
-  "sha256": "620c186d7aeb64026d922c057b1bf5d14ab8ad0caffcd06daf60fd560faabaf1",
-  "firma": "MEUCIQCUaLkR6CvrnzHHWY/54qKP4KUcJ2umtk+Z0TkJ1LlqSQIgY5bA52FHHvEuRVFM5DKshIo931nkASDWIRLYe1cxmoU=",
-  "notas": "Código de caja del Agente Factura Fácil por equipo",
-  "fecha": "2026-12-16T15:11:58-05:00",
-  "commit": "bebdeff"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1529-1.0.29-d36790e/tuvendor-ota-20261216.1529-1.0.29-d36790e.bundle",
+  "sha256": "9aec046f79c59f4cf49382b63ea760002e2aab3b57d9c59a9ce4a5bbf22a0ac9",
+  "firma": "MEUCIBmyL04Rigj93gzZ8RXg1oHIX93Vz6UZotZpP6BuWXf0AiEAvBDLb111LoJhDYbt7fOIzO/LnOgHljX7gckGrKRybkc=",
+  "notas": "Puertos del agente Factura Fácil y del servidor de impresión, más claros",
+  "fecha": "2026-12-16T15:29:54-05:00",
+  "commit": "d36790e"
 }
