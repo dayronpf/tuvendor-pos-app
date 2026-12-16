@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1558-1.0.33-4aecd85",
+  "version": "20261216.1622-1.0.34-016e00a",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1558-1.0.33-4aecd85/tuvendor-ota-20261216.1558-1.0.33-4aecd85.bundle",
-  "sha256": "7447c2dc47c731a44fdf505859085af76ded8251afc8f80122267762e202073e",
-  "firma": "MEUCIQDCSliCRBRs1Y8XKQgCa4Cq9AA30iRS0EHVwrifUWHBwwIgIRX25Y16L+VsX0vPj9UiBx26ulLCG4amnyDO82rxZfI=",
-  "notas": "Pantalla del agente: valores completos",
-  "fecha": "2026-12-16T15:59:05-05:00",
-  "commit": "4aecd85"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1622-1.0.34-016e00a/tuvendor-ota-20261216.1622-1.0.34-016e00a.bundle",
+  "sha256": "ed810604ff37528a850bfe835ec0a69a68713bbf47b5e387137c8320bcfc3d5c",
+  "firma": "MEQCIDDfP+8kj9eQ0x35SGyOxxc3gv5kxGFrIU6BeXPEw5N0AiB/roWTU9Pex1HXDqbR9DtMsj38KT9JLpGocQxBcO2Ybw==",
+  "notas": "Pantalla del agente Factura Fácil más clara",
+  "fecha": "2026-12-16T16:23:11-05:00",
+  "commit": "016e00a"
 }
