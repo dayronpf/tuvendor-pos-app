@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1550-1.0.32-aeccf1f",
+  "version": "20261216.1558-1.0.33-4aecd85",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1550-1.0.32-aeccf1f/tuvendor-ota-20261216.1550-1.0.32-aeccf1f.bundle",
-  "sha256": "bff1df623ec21aad659595130277fbb79ab4f441f6b97bb3391895ac55a1e920",
-  "firma": "MEUCIQCi3XpHGUGm25IG7zWuqfR7mjgtAtMsVjdUOqzIw036mgIgePU9CGZx5ifmGiDx1rlsyto5Bjbk6a1IAoM9s2rfjlc=",
-  "notas": "Aviso cuando la sucursal no tiene formas de pago",
-  "fecha": "2026-12-16T15:50:43-05:00",
-  "commit": "aeccf1f"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1558-1.0.33-4aecd85/tuvendor-ota-20261216.1558-1.0.33-4aecd85.bundle",
+  "sha256": "7447c2dc47c731a44fdf505859085af76ded8251afc8f80122267762e202073e",
+  "firma": "MEUCIQDCSliCRBRs1Y8XKQgCa4Cq9AA30iRS0EHVwrifUWHBwwIgIRX25Y16L+VsX0vPj9UiBx26ulLCG4amnyDO82rxZfI=",
+  "notas": "Pantalla del agente: valores completos",
+  "fecha": "2026-12-16T15:59:05-05:00",
+  "commit": "4aecd85"
 }
