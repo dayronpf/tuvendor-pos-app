@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1817-1.0.43-3fad085",
+  "version": "20261216.1823-1.0.44-7139b49",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1817-1.0.43-3fad085/tuvendor-ota-20261216.1817-1.0.43-3fad085.bundle",
-  "sha256": "551811f82febf9f47864cb7ba1b5765ca4223eda04a72945d7e3140c1b30dc46",
-  "firma": "MEUCIQDL5zJCq8eNnOKBZFYO73Denl2t2rThmQ6BrhDLQEKEwgIgbm+3uGRq0wOhoFih1+rqlai+Mfgex7BNhudUoZGb5IY=",
-  "notas": "Impresora USB más clara",
-  "fecha": "2026-12-16T18:17:35-05:00",
-  "commit": "3fad085"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1823-1.0.44-7139b49/tuvendor-ota-20261216.1823-1.0.44-7139b49.bundle",
+  "sha256": "3685fdcd8595042478c63243cd8379863ba2f22e6a8a2c6f5a36a85f3a2ecb50",
+  "firma": "MEYCIQC9iOQvHiS0VMWUed20mIpnmUfK9fREEP+R1ElsVZ6BTAIhAP1iiwAgTN66qpgburVq65QAsrJ0/F8nFEACuSnBOEEv",
+  "notas": "Registro de impresiones más claro",
+  "fecha": "2026-12-16T18:24:02-05:00",
+  "commit": "7139b49"
 }
