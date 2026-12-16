@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1803-1.0.41-dc94142",
+  "version": "20261216.1805-1.0.42-06df2c4",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1803-1.0.41-dc94142/tuvendor-ota-20261216.1803-1.0.41-dc94142.bundle",
-  "sha256": "ad2ab97c2dadf503c81fa23e5b1425974a9bf2ecce7e9fec9cc4d64bd3860047",
-  "firma": "MEQCIBzKIhe8j7H2ZLrfmgkWvVMnscVClvofIdBS7/XVa3HEAiBCQO6xf7lTtG+O+eYPq6yEX3Zd9MrGOfaEQ3r72Ya4gQ==",
-  "notas": "Editor de impresora más claro",
-  "fecha": "2026-12-16T18:04:10-05:00",
-  "commit": "dc94142"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1805-1.0.42-06df2c4/tuvendor-ota-20261216.1805-1.0.42-06df2c4.bundle",
+  "sha256": "207d7641e37738977cfa5e2aad1a3a67de38407fa2b05a36991c208d37ee49ed",
+  "firma": "MEUCIFh80KDNVK7tGl9vOpwilx5iZ9EZ9YoDePJka6Va6zejAiEAtHpuU4GQi1YaCUemHKVR5Mlrl8veLQd6G72e0GoOdI0=",
+  "notas": "Editor de impresora: categorías más claras",
+  "fecha": "2026-12-16T18:06:16-05:00",
+  "commit": "06df2c4"
 }
