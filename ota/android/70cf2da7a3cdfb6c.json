@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1541-1.0.31-e1ac95f",
+  "version": "20261216.1550-1.0.32-aeccf1f",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1541-1.0.31-e1ac95f/tuvendor-ota-20261216.1541-1.0.31-e1ac95f.bundle",
-  "sha256": "afa008a1ae56098439feed0d66f60c1a22b31176f01e33f4d43b38c50b502f86",
-  "firma": "MEYCIQDtBqUIRTlGps2J0Xhj5h/Ci4sfzqle/yA2y9cY7dDXHAIhANHKvzqVVcJS1d5OzgDFDA3/Wn0q7oCdVIBrIqNAXu5I",
-  "notas": "Servidor de impresión en el 8092 para convivir con la app vieja",
-  "fecha": "2026-12-16T15:41:50-05:00",
-  "commit": "e1ac95f"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1550-1.0.32-aeccf1f/tuvendor-ota-20261216.1550-1.0.32-aeccf1f.bundle",
+  "sha256": "bff1df623ec21aad659595130277fbb79ab4f441f6b97bb3391895ac55a1e920",
+  "firma": "MEUCIQCi3XpHGUGm25IG7zWuqfR7mjgtAtMsVjdUOqzIw036mgIgePU9CGZx5ifmGiDx1rlsyto5Bjbk6a1IAoM9s2rfjlc=",
+  "notas": "Aviso cuando la sucursal no tiene formas de pago",
+  "fecha": "2026-12-16T15:50:43-05:00",
+  "commit": "aeccf1f"
 }
