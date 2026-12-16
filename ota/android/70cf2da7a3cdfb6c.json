@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1823-1.0.44-7139b49",
+  "version": "20261216.1829-1.0.45-c336c03",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1823-1.0.44-7139b49/tuvendor-ota-20261216.1823-1.0.44-7139b49.bundle",
-  "sha256": "3685fdcd8595042478c63243cd8379863ba2f22e6a8a2c6f5a36a85f3a2ecb50",
-  "firma": "MEYCIQC9iOQvHiS0VMWUed20mIpnmUfK9fREEP+R1ElsVZ6BTAIhAP1iiwAgTN66qpgburVq65QAsrJ0/F8nFEACuSnBOEEv",
-  "notas": "Registro de impresiones más claro",
-  "fecha": "2026-12-16T18:24:02-05:00",
-  "commit": "7139b49"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1829-1.0.45-c336c03/tuvendor-ota-20261216.1829-1.0.45-c336c03.bundle",
+  "sha256": "4803b4228cb563b48ef186f5f0d7b60ee58aad0e432d41ff90efcd3fd1676f92",
+  "firma": "MEUCICk2bwnNWjJeU09DmoqsgYilV23tvNWK09q9coxCB2sqAiEAzmYhhMreq31qXnpHiup6EyjWvn28f6wHQXbcQpmEE6c=",
+  "notas": "Cuenta de este equipo más clara",
+  "fecha": "2026-12-16T18:30:09-05:00",
+  "commit": "c336c03"
 }
