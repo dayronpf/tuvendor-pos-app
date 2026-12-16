@@ -1,10 +1,10 @@
 {
-  "version": "20261215.1809-1.0.26-be05dea",
+  "version": "20261216.0004-1.0.26-be05dea",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261215.1809-1.0.26-be05dea/tuvendor-ota-20261215.1809-1.0.26-be05dea.bundle",
-  "sha256": "9ad59206247ca8a8f38c4bba70aad07cefaae0f889b9ff8cd26ed4481edc472d",
-  "firma": "MEUCIQDL7HuBreqid7IbKvojpR7A6CImU2364eSLY+K/6N6vUAIgBUC6IUHyJpHwrftEwE3yH6qx7KWOXQWi5hDYc9XZ4uA=",
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.0004-1.0.26-be05dea/tuvendor-ota-20261216.0004-1.0.26-be05dea.bundle",
+  "sha256": "d159589bdc5ff3cc8258ef1a02db25a29a740211be13d5f69cd101fffa5f40f6",
+  "firma": "MEYCIQCvjK1poemW8i75L+vvSfYtSVJUhrXl7h2qgaeGvalYuwIhAN9+u6jq2amw4UYw63EI5sD63foX9L5Pcdp+BRcs/YgM",
   "notas": "Aviso de comanda con lo que confirma el servidor",
-  "fecha": "2026-12-15T18:09:37-05:00",
+  "fecha": "2026-12-16T00:04:13-05:00",
   "commit": "be05dea"
 }
