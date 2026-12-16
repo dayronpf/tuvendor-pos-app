@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1641-1.0.38-d6f6658",
+  "version": "20261216.1757-1.0.39-4396a90",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1641-1.0.38-d6f6658/tuvendor-ota-20261216.1641-1.0.38-d6f6658.bundle",
-  "sha256": "79be283bca29d3e181f6ef4b795ea4c756eecd5be2c76fb2c0a2a1335e090985",
-  "firma": "MEUCIQDKokUuMs2hvQD/zSImEwoKf6LC7ucNJGCsq7E8RlafKQIgUTmkizCbAqdmbyPCvTc/P85vDx93VODyNt0mjinpYoI=",
-  "notas": "Servidor de impresión: no se apaga al recibir de otros equipos",
-  "fecha": "2026-12-16T16:41:21-05:00",
-  "commit": "d6f6658"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1757-1.0.39-4396a90/tuvendor-ota-20261216.1757-1.0.39-4396a90.bundle",
+  "sha256": "79f1354ef52748a752141dd533d30050260facaeffda48be9bf33f5e55e9c367",
+  "firma": "MEUCIDsZVWGJy/thi4aOJAGH/4a0J8YN9myRKIDrXpQFr1MRAiEA+gGZ3wLSZxA8yvvdbsWuCyCu58pDtRgR5OPoBYRHH74=",
+  "notas": "Impresoras más claras",
+  "fecha": "2026-12-16T17:58:14-05:00",
+  "commit": "4396a90"
 }
