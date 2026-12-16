@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1529-1.0.29-d36790e",
+  "version": "20261216.1531-1.0.30-c37f8a9",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1529-1.0.29-d36790e/tuvendor-ota-20261216.1529-1.0.29-d36790e.bundle",
-  "sha256": "9aec046f79c59f4cf49382b63ea760002e2aab3b57d9c59a9ce4a5bbf22a0ac9",
-  "firma": "MEUCIBmyL04Rigj93gzZ8RXg1oHIX93Vz6UZotZpP6BuWXf0AiEAvBDLb111LoJhDYbt7fOIzO/LnOgHljX7gckGrKRybkc=",
-  "notas": "Puertos del agente Factura Fácil y del servidor de impresión, más claros",
-  "fecha": "2026-12-16T15:29:54-05:00",
-  "commit": "d36790e"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1531-1.0.30-c37f8a9/tuvendor-ota-20261216.1531-1.0.30-c37f8a9.bundle",
+  "sha256": "1f5e48b7e4a41347c44ad0246a1e4e75d2cc1dfb3215cd17dfd06d6affd34995",
+  "firma": "MEQCIAbrsnwpYNQUvPRicQNgesf4kI+dJLMLaK0LNnMQ83wrAiASmgkyP1JqRvnAgNnW/zSuQ5SeZRAidCwdEBZPb+EjEA==",
+  "notas": "Puertos más claros y sin aviso falso de versión nueva",
+  "fecha": "2026-12-16T15:32:12-05:00",
+  "commit": "c37f8a9"
 }
