@@ -1,10 +1,10 @@
 {
-  "version": "20261216.0004-1.0.26-be05dea",
+  "version": "20261216.1504-1.0.27-be05dea",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.0004-1.0.26-be05dea/tuvendor-ota-20261216.0004-1.0.26-be05dea.bundle",
-  "sha256": "d159589bdc5ff3cc8258ef1a02db25a29a740211be13d5f69cd101fffa5f40f6",
-  "firma": "MEYCIQCvjK1poemW8i75L+vvSfYtSVJUhrXl7h2qgaeGvalYuwIhAN9+u6jq2amw4UYw63EI5sD63foX9L5Pcdp+BRcs/YgM",
-  "notas": "Aviso de comanda con lo que confirma el servidor",
-  "fecha": "2026-12-16T00:04:13-05:00",
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1504-1.0.27-be05dea/tuvendor-ota-20261216.1504-1.0.27-be05dea.bundle",
+  "sha256": "1ec78bf0317c6768344958e4e0d6060520411d795770fbe98d7aeaca6afa8e14",
+  "firma": "MEYCIQDs26Oa1hdo3f7CAVUngAE1lb6Gl9uBeC2mQihrtpF6MwIhAOZ44LGaR3hUU9K7dB8ImgXt+qSCuek1vN0ODTgb3V+7",
+  "notas": "Mismo código del APK 1.0.27",
+  "fecha": "2026-12-16T15:04:58-05:00",
   "commit": "be05dea"
 }
