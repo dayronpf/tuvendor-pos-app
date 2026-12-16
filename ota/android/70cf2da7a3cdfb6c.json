@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1805-1.0.42-06df2c4",
+  "version": "20261216.1817-1.0.43-3fad085",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1805-1.0.42-06df2c4/tuvendor-ota-20261216.1805-1.0.42-06df2c4.bundle",
-  "sha256": "207d7641e37738977cfa5e2aad1a3a67de38407fa2b05a36991c208d37ee49ed",
-  "firma": "MEUCIFh80KDNVK7tGl9vOpwilx5iZ9EZ9YoDePJka6Va6zejAiEAtHpuU4GQi1YaCUemHKVR5Mlrl8veLQd6G72e0GoOdI0=",
-  "notas": "Editor de impresora: categorías más claras",
-  "fecha": "2026-12-16T18:06:16-05:00",
-  "commit": "06df2c4"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1817-1.0.43-3fad085/tuvendor-ota-20261216.1817-1.0.43-3fad085.bundle",
+  "sha256": "551811f82febf9f47864cb7ba1b5765ca4223eda04a72945d7e3140c1b30dc46",
+  "firma": "MEUCIQDL5zJCq8eNnOKBZFYO73Denl2t2rThmQ6BrhDLQEKEwgIgbm+3uGRq0wOhoFih1+rqlai+Mfgex7BNhudUoZGb5IY=",
+  "notas": "Impresora USB más clara",
+  "fecha": "2026-12-16T18:17:35-05:00",
+  "commit": "3fad085"
 }
