@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1626-1.0.35-b0fa9ff",
+  "version": "20261216.1630-1.0.36-ee2a1d6",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1626-1.0.35-b0fa9ff/tuvendor-ota-20261216.1626-1.0.35-b0fa9ff.bundle",
-  "sha256": "af2bb301306269f5052c6f79ba2454631a2616c3012c788ea6f5c3c56d28f6c7",
-  "firma": "MEQCIBsF7/hamZbuDSwRawWq2h1AOe5U0+mzqiwsFKtJK80xAiAQhipHkNK8ceVgYfLIHFcANiAKlcJfwNnuSUqDwbeo8w==",
-  "notas": "Menú de Ajustes: actualización marcada en su sección",
-  "fecha": "2026-12-16T16:27:01-05:00",
-  "commit": "b0fa9ff"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1630-1.0.36-ee2a1d6/tuvendor-ota-20261216.1630-1.0.36-ee2a1d6.bundle",
+  "sha256": "aad825bca5b323fd243ccf362e436c98ac0f8de8964d0ded40f1fe519f7a82d7",
+  "firma": "MEYCIQC21SZJXMu9RNOg2zygCsnxt+0SNfWBT8VV61/QxNxTmQIhAM34Ym37YITBmnwBb9C2Gbgp44mnoP6yRftltGpU2BDo",
+  "notas": "Agente Factura Fácil: etiquetas completas en vertical",
+  "fecha": "2026-12-16T16:30:12-05:00",
+  "commit": "ee2a1d6"
 }
