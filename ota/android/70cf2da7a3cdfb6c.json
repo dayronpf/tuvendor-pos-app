@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1531-1.0.30-c37f8a9",
+  "version": "20261216.1541-1.0.31-e1ac95f",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1531-1.0.30-c37f8a9/tuvendor-ota-20261216.1531-1.0.30-c37f8a9.bundle",
-  "sha256": "1f5e48b7e4a41347c44ad0246a1e4e75d2cc1dfb3215cd17dfd06d6affd34995",
-  "firma": "MEQCIAbrsnwpYNQUvPRicQNgesf4kI+dJLMLaK0LNnMQ83wrAiASmgkyP1JqRvnAgNnW/zSuQ5SeZRAidCwdEBZPb+EjEA==",
-  "notas": "Puertos más claros y sin aviso falso de versión nueva",
-  "fecha": "2026-12-16T15:32:12-05:00",
-  "commit": "c37f8a9"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1541-1.0.31-e1ac95f/tuvendor-ota-20261216.1541-1.0.31-e1ac95f.bundle",
+  "sha256": "afa008a1ae56098439feed0d66f60c1a22b31176f01e33f4d43b38c50b502f86",
+  "firma": "MEYCIQDtBqUIRTlGps2J0Xhj5h/Ci4sfzqle/yA2y9cY7dDXHAIhANHKvzqVVcJS1d5OzgDFDA3/Wn0q7oCdVIBrIqNAXu5I",
+  "notas": "Servidor de impresión en el 8092 para convivir con la app vieja",
+  "fecha": "2026-12-16T15:41:50-05:00",
+  "commit": "e1ac95f"
 }
