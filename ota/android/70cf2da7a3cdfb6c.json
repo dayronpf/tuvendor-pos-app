@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1622-1.0.34-016e00a",
+  "version": "20261216.1626-1.0.35-b0fa9ff",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1622-1.0.34-016e00a/tuvendor-ota-20261216.1622-1.0.34-016e00a.bundle",
-  "sha256": "ed810604ff37528a850bfe835ec0a69a68713bbf47b5e387137c8320bcfc3d5c",
-  "firma": "MEQCIDDfP+8kj9eQ0x35SGyOxxc3gv5kxGFrIU6BeXPEw5N0AiB/roWTU9Pex1HXDqbR9DtMsj38KT9JLpGocQxBcO2Ybw==",
-  "notas": "Pantalla del agente Factura Fácil más clara",
-  "fecha": "2026-12-16T16:23:11-05:00",
-  "commit": "016e00a"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1626-1.0.35-b0fa9ff/tuvendor-ota-20261216.1626-1.0.35-b0fa9ff.bundle",
+  "sha256": "af2bb301306269f5052c6f79ba2454631a2616c3012c788ea6f5c3c56d28f6c7",
+  "firma": "MEQCIBsF7/hamZbuDSwRawWq2h1AOe5U0+mzqiwsFKtJK80xAiAQhipHkNK8ceVgYfLIHFcANiAKlcJfwNnuSUqDwbeo8w==",
+  "notas": "Menú de Ajustes: actualización marcada en su sección",
+  "fecha": "2026-12-16T16:27:01-05:00",
+  "commit": "b0fa9ff"
 }
