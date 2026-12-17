@@ -1,10 +1,10 @@
 {
-  "version": "20261217.1311-1.0.52-2ed70ea",
+  "version": "20261217.1348-1.0.53-1bf2a8b",
   "huella": "13b357be561332ba",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261217.1311-1.0.52-2ed70ea/tuvendor-ota-windows-20261217.1311-1.0.52-2ed70ea.bundle",
-  "sha256": "bd9db198bbb1bbf899a9d8585b49fe0431048226e570f1e799aab2cd365cb3a4",
-  "firma": "MEYCIQDdLb6EpZm4U4qMVVEDv1YIGSKnca4YZkxSVB2rmGzu8AIhAKgg2U/9dSb3xYm+Lf4DrTMz3Lex0dL5WYhOIIJYOp0h",
-  "notas": "Administración › Gastos: registrar gastos con foto e IA, pagos y abonos, también sin internet",
-  "fecha": "2026-12-17T13:11:31-05:00",
-  "commit": "2ed70ea"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261217.1348-1.0.53-1bf2a8b/tuvendor-ota-windows-20261217.1348-1.0.53-1bf2a8b.bundle",
+  "sha256": "96384ee7e38b631cf888e138616a23fca1e53af5267fbee95bea68e5c1ed1b64",
+  "firma": "MEQCIH/2FwKuX785iuG1YT4rLhaCZYW954iuimW1v7yyjSq+AiAtYL5+KtH32soYxqP8a5/mXIh8ULpOSuGM5K9/xwofcg==",
+  "notas": "Nuevo gasto más rápido en tablet: pantalla completa, proveedor arriba sin tapar el teclado",
+  "fecha": "2026-12-17T13:48:20-05:00",
+  "commit": "1bf2a8b"
 }
