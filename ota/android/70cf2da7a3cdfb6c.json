@@ -1,10 +1,10 @@
 {
-  "version": "20261217.1153-1.0.51-6dbf3e0",
+  "version": "20261217.1311-1.0.52-2ed70ea",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261217.1153-1.0.51-6dbf3e0/tuvendor-ota-20261217.1153-1.0.51-6dbf3e0.bundle",
-  "sha256": "a1312c47460519d92710ea601d80527fe2a0c6bc1ea51904b8344b8ccb775e2c",
-  "firma": "MEUCIQD9i3D2nDs8L3DYRl2YzXspoEDI4VxyZ7GO/uAhlleTeQIgZg4DwIBMO1eh8VgLZNpW4GTG+CsfwTqWG4P5kl/QGkM=",
-  "notas": "Aviso de caja abierta en otra sucursal; equipos sin duplicar al enlazar",
-  "fecha": "2026-12-17T11:53:47-05:00",
-  "commit": "6dbf3e0"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261217.1311-1.0.52-2ed70ea/tuvendor-ota-20261217.1311-1.0.52-2ed70ea.bundle",
+  "sha256": "4b3f050f2d75e2fd39b66bb83b4e01514c6c50441937ef8a0c7a76e00bb441d6",
+  "firma": "MEQCIEw9ub/F8Q5tX7JQDSFuyoMBPiuPwdfkqWWtZwXqLJHnAiATn6NGf82y287SPVfel6uhVAgMwZbXhZ3n8KnFx1spmw==",
+  "notas": "Administración › Gastos: registrar gastos con foto e IA, pagos y abonos, también sin internet",
+  "fecha": "2026-12-17T13:11:31-05:00",
+  "commit": "2ed70ea"
 }
