@@ -1,10 +1,10 @@
 {
-  "version": "20261217.1125-1.0.50-d6583c3",
+  "version": "20261217.1153-1.0.51-6dbf3e0",
   "huella": "13b357be561332ba",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261217.1125-1.0.50-d6583c3/tuvendor-ota-windows-20261217.1125-1.0.50-d6583c3.bundle",
-  "sha256": "34a4c9a53de73b7e29bb2365deae4b9a120c98f3a222b869edc13ec6a89650d0",
-  "firma": "MEYCIQDQqgoQ+5BLV11rL91zNMzjz53c4XlRgOO8RtFgrqjCZAIhAIdgU3N7mWqMnC6QyLFJM0GKOTVyOpxTOmMWB5j8hmKf",
-  "notas": "Correcciones vistas en Windows: agente, foco de campos y áreas sin mesas",
-  "fecha": "2026-12-17T11:25:31-05:00",
-  "commit": "d6583c3"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261217.1153-1.0.51-6dbf3e0/tuvendor-ota-windows-20261217.1153-1.0.51-6dbf3e0.bundle",
+  "sha256": "ae13956bc7ccf2231664d5e2f49a139c4f04a23691ab51196dc795f4bb201ddb",
+  "firma": "MEQCICclshcatCqSShiDLLosNb3PJTRBlgJdQsnPE+Wdh5uMAiA1eN8Io8Dq+8PHoPE5BYA14rbtHmOaJQcWlORS++r3ig==",
+  "notas": "Aviso de caja abierta en otra sucursal; equipos sin duplicar al enlazar",
+  "fecha": "2026-12-17T11:53:47-05:00",
+  "commit": "6dbf3e0"
 }
