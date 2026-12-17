@@ -1,10 +1,10 @@
 {
-  "version": "20261217.1112-1.0.49-c87b620",
+  "version": "20261217.1125-1.0.50-d6583c3",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261217.1112-1.0.49-c87b620/tuvendor-ota-20261217.1112-1.0.49-c87b620.bundle",
-  "sha256": "59e89bda14829b286b4c16693b30c8d3399d35ab9b9d850e20fd0c39b3d46e17",
-  "firma": "MEQCIAKjoE857X9HlYmBGj+pNpx5o9eQKxwCU54aYi9FWcx9AiAV6ro+xXdrbdMEl7MR/u3nmXCrjfZ+ncsaq5NApL/74w==",
-  "notas": "Windows encuentra el agente Factura Fácil en el 8080 u 8081",
-  "fecha": "2026-12-17T11:13:30-05:00",
-  "commit": "c87b620"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261217.1125-1.0.50-d6583c3/tuvendor-ota-20261217.1125-1.0.50-d6583c3.bundle",
+  "sha256": "2e28a9f95d5f642545d69036e8fddc429de674c3614254d2806769e275469de3",
+  "firma": "MEQCIENz2Q2C8KkpsRKemcs38DRBGvjYRPckRFqWsoRWkKImAiBFHPDmVu1yLeZ2KP5jCGUBmEpZGRZTh9w7B59Ad/+XYg==",
+  "notas": "Correcciones vistas en Windows: agente, foco de campos y áreas sin mesas",
+  "fecha": "2026-12-17T11:25:31-05:00",
+  "commit": "d6583c3"
 }
