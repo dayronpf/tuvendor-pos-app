@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1834-1.0.47-4899a28",
+  "version": "20261216.1907-1.0.48-6e7ec64",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1834-1.0.47-4899a28/tuvendor-ota-20261216.1834-1.0.47-4899a28.bundle",
-  "sha256": "58f3d98fc5482468b915ba4b857ba94b9cb38139377c6f493fba26283e26534f",
-  "firma": "MEQCIEz41X/UZHXQcW0aOmrhM5F2yD12X709vyQWuQ3qjNygAiAokoI00nUdJcNZpUC9Ub0kCMp0CBo4ueQ3f6FKNUPhTQ==",
-  "notas": "Cuenta: nombre del usuario",
-  "fecha": "2026-12-16T18:35:01-05:00",
-  "commit": "4899a28"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1907-1.0.48-6e7ec64/tuvendor-ota-20261216.1907-1.0.48-6e7ec64.bundle",
+  "sha256": "afc9d4e4a01847322c83f80950878607e1784e4c7dc647c217dbf6964c70db79",
+  "firma": "MEUCIQD4UMd7kYdh2us4lkwELOXNp4ro6VcSr4GpEXFZoMv9mgIgfzyNA8DhO7JVzRfGbzs0pCGokXGrvtDUmhSdX0Pn00E=",
+  "notas": "Mismo código del APK 1.0.48",
+  "fecha": "2026-12-16T19:07:38-05:00",
+  "commit": "6e7ec64"
 }
