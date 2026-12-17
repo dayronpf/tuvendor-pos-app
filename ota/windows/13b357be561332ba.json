@@ -1,10 +1,10 @@
 {
-  "version": "20261216.1907-1.0.48-6e7ec64",
+  "version": "20261217.1112-1.0.49-c87b620",
   "huella": "13b357be561332ba",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261216.1907-1.0.48-6e7ec64/tuvendor-ota-windows-20261216.1907-1.0.48-6e7ec64.bundle",
-  "sha256": "4e2824adaf2b189c6b0ecd2265dde53da168a02f13337b5b09925019293324a7",
-  "firma": "MEUCIFDVGG7N5/2rEwwdN3OqJ0IFjbLLrRFRSDTFAJxhOAmWAiEAuZQLTQpHFdf7Ofp5sbnaJSyyz6Bl8f9Ib2CkWW+KIpA=",
-  "notas": "Mismo código del APK 1.0.48",
-  "fecha": "2026-12-16T19:07:38-05:00",
-  "commit": "6e7ec64"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261217.1112-1.0.49-c87b620/tuvendor-ota-windows-20261217.1112-1.0.49-c87b620.bundle",
+  "sha256": "cfbb3fbe72d63ab283504d044492279f26bea18e821f046b9ed4a144c07700f9",
+  "firma": "MEUCIB2T2fWN2SeaNuIGPkQ9jr9KLeiMG2lKH9Mx9l4DRyCCAiEAnYMOXMrd5evwNaCt89M2rUoC328NKXrBqzK60TwpFBc=",
+  "notas": "Windows encuentra el agente Factura Fácil en el 8080 u 8081",
+  "fecha": "2026-12-17T11:13:30-05:00",
+  "commit": "c87b620"
 }
