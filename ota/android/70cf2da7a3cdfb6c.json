@@ -1,10 +1,10 @@
 {
-  "version": "20261218.1540-1.0.55-17a5b87",
+  "version": "20261218.1609-1.0.56-fc6c35e",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1540-1.0.55-17a5b87/tuvendor-ota-20261218.1540-1.0.55-17a5b87.bundle",
-  "sha256": "035dcdb4dd031763c89d6e6758cb0d8d3f72c82ce35093aa86a639d1cb54dbcf",
-  "firma": "MEQCIGoGTPZyHhi5pmd3gUNrSxeKYoG5+Ph2f6ywFWXelb0oAiAKPxrluZEwpgMvIuofDc6E2yQKSHWFblLwKOGv+YI8WA==",
-  "notas": "Precio del grupo de la sucursal cuando el cliente no tiene grupo (bebidas MR FRIAS)",
-  "fecha": "2026-12-18T15:41:02-05:00",
-  "commit": "17a5b87"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1609-1.0.56-fc6c35e/tuvendor-ota-20261218.1609-1.0.56-fc6c35e.bundle",
+  "sha256": "b388017c01543f794ed22a754e3f6d75368e399a7b94f8b04fa8872d9a7e089d",
+  "firma": "MEQCIE5KPaaptW7fMBTAvJsJy68/U9RKvzE+GNC8HKo8b0mxAiBSM5Wim8lHhTvuYZCvRr0cpZKefUJq0hIB5qADbIXvjg==",
+  "notas": "QR largo de Factura Fácil completo al imprimir y reimprimir",
+  "fecha": "2026-12-18T16:09:53-05:00",
+  "commit": "fc6c35e"
 }
