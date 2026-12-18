@@ -1,10 +1,10 @@
 {
-  "version": "20261218.1706-1.0.60-c9e8b71",
+  "version": "20261218.1721-1.0.61-eb5a5b3",
   "huella": "13b357be561332ba",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1706-1.0.60-c9e8b71/tuvendor-ota-windows-20261218.1706-1.0.60-c9e8b71.bundle",
-  "sha256": "cfa19cabea4d0324f36ae2bcabb6a5af648dcbb382152d8b2c8aa612a5513572",
-  "firma": "MEUCIQDqG67V5j3SHUQZNxyR84AZed9KL+NZ90T2Zmd+Cwmw9gIgN9XpAYKeHoskmlFbhd0HFLRn/I9W/onzbzkfQHkdG0Q=",
-  "notas": "PedidosYa sale fiscal con el Agente Factura Fácil",
-  "fecha": "2026-12-18T17:06:32-05:00",
-  "commit": "c9e8b71"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1721-1.0.61-eb5a5b3/tuvendor-ota-windows-20261218.1721-1.0.61-eb5a5b3.bundle",
+  "sha256": "d607fd28e423273037500de05b68a961b69127ccd44794fc308b10c6c80e54cf",
+  "firma": "MEYCIQDg3DHLxXBP3OAdNrvjGdjAmwFRl81KHLU9VXfncKKWnAIhAL0t/z0A7gVYTEvCtBAczBhCuY1Zy2gPrU1EJLXdGjnB",
+  "notas": "Pagos Otro con descripción para el agente",
+  "fecha": "2026-12-18T17:22:06-05:00",
+  "commit": "eb5a5b3"
 }
