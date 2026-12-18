@@ -1,10 +1,10 @@
 {
-  "version": "20261218.1651-1.0.59-9cd97c9",
+  "version": "20261218.1706-1.0.60-c9e8b71",
   "huella": "13b357be561332ba",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1651-1.0.59-9cd97c9/tuvendor-ota-windows-20261218.1651-1.0.59-9cd97c9.bundle",
-  "sha256": "984c93a62665eb0f822c0d00b0610d14b00caadeb30473a4a347c06dc32bc759",
-  "firma": "MEQCIHLl6lI7A59E0AOJMhrUSwOaP5DOaoB6cl4aK5g4rOB7AiBjqeP1fRS6115Tg56IiJuT1xXK/KKbzv5hIPe4VUgMAA==",
-  "notas": "Pedir a planta más compacto en tablet",
-  "fecha": "2026-12-18T16:51:21-05:00",
-  "commit": "9cd97c9"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1706-1.0.60-c9e8b71/tuvendor-ota-windows-20261218.1706-1.0.60-c9e8b71.bundle",
+  "sha256": "cfa19cabea4d0324f36ae2bcabb6a5af648dcbb382152d8b2c8aa612a5513572",
+  "firma": "MEUCIQDqG67V5j3SHUQZNxyR84AZed9KL+NZ90T2Zmd+Cwmw9gIgN9XpAYKeHoskmlFbhd0HFLRn/I9W/onzbzkfQHkdG0Q=",
+  "notas": "PedidosYa sale fiscal con el Agente Factura Fácil",
+  "fecha": "2026-12-18T17:06:32-05:00",
+  "commit": "c9e8b71"
 }
