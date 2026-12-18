@@ -1,10 +1,10 @@
 {
-  "version": "20261218.1721-1.0.61-eb5a5b3",
+  "version": "20261218.1840-1.0.62-9c556ab",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1721-1.0.61-eb5a5b3/tuvendor-ota-20261218.1721-1.0.61-eb5a5b3.bundle",
-  "sha256": "50e13e9f19e336345682613623f1cfac9207bf7257966b92adfbc9133780a04a",
-  "firma": "MEUCIQDMdugePGmCaIT4RRIgyMNNp2ByGB6BHaAd6tCkLzQGUgIgeN/gazayX4iS3c+MaYtpxFOkFb6f/3wZazZwSAT/OvQ=",
-  "notas": "Pagos Otro con descripción para el agente",
-  "fecha": "2026-12-18T17:22:06-05:00",
-  "commit": "eb5a5b3"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1840-1.0.62-9c556ab/tuvendor-ota-20261218.1840-1.0.62-9c556ab.bundle",
+  "sha256": "29e8a6b7a614ea0a3de6581ec2aca84281ae90dcc276d3ad024468daf229ef18",
+  "firma": "MEQCIEWoBEGCgA7ImiSuYv8prbEBdnt90hHZSzntFeZADEFjAiAQAMXnTQUGLUU2t+rk4gSTxdPkFg2ZFfg9x8o+p6pMcQ==",
+  "notas": "Administración y Pedir a planta con la caja cerrada",
+  "fecha": "2026-12-18T18:40:51-05:00",
+  "commit": "9c556ab"
 }
