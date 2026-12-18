@@ -1,10 +1,10 @@
 {
-  "version": "20261218.1442-1.0.54-827a518",
+  "version": "20261218.1540-1.0.55-17a5b87",
   "huella": "13b357be561332ba",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1442-1.0.54-827a518/tuvendor-ota-windows-20261218.1442-1.0.54-827a518.bundle",
-  "sha256": "1706c3439b7c03d6ee11d196ef3c3ea25b0e22681ab984cba224949d25ef41bc",
-  "firma": "MEYCIQDJs3NS1LdeHJ6nbTyURBDOqVUZZ2aWM/piq7Azh47SlgIhAN+qfyiZ+LPm6tId0OKj0+qS1NJsVg3q2z071yV8e9Cu",
-  "notas": "Corrige el precio con grupo de precios (PedidosYa) y el botón de cobro sobre el teclado",
-  "fecha": "2026-12-18T14:42:19-05:00",
-  "commit": "827a518"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1540-1.0.55-17a5b87/tuvendor-ota-windows-20261218.1540-1.0.55-17a5b87.bundle",
+  "sha256": "428a0c3c9e1c8af458a55ee84c54a9dbdaffca41b0e9c309c8a9b43fd423c7e6",
+  "firma": "MEQCIC2mGcVw6XqBY5307a7hm4VZEySoU4qoQpbC2D4ow9sKAiA/2U8nYbvnV54zTg8EAVXSuGUnlizTfrIvpkJ/rMGsJg==",
+  "notas": "Precio del grupo de la sucursal cuando el cliente no tiene grupo (bebidas MR FRIAS)",
+  "fecha": "2026-12-18T15:41:02-05:00",
+  "commit": "17a5b87"
 }
