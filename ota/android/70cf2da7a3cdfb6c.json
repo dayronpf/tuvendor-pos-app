@@ -1,10 +1,10 @@
 {
-  "version": "20261217.1348-1.0.53-1bf2a8b",
+  "version": "20261218.1442-1.0.54-827a518",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261217.1348-1.0.53-1bf2a8b/tuvendor-ota-20261217.1348-1.0.53-1bf2a8b.bundle",
-  "sha256": "b70f6973267f566231df406e5ac923b854b1e8356d85b7236efafce559ef7bdf",
-  "firma": "MEUCIGZcIwO+1TUoxzfxeVJhVsFPMKvXBXHav/RQjpFrpx0rAiEAq01vEscZJGleWb6dpjPvdWr+vYc6eMgRolUCJugXJno=",
-  "notas": "Nuevo gasto más rápido en tablet: pantalla completa, proveedor arriba sin tapar el teclado",
-  "fecha": "2026-12-17T13:48:20-05:00",
-  "commit": "1bf2a8b"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1442-1.0.54-827a518/tuvendor-ota-20261218.1442-1.0.54-827a518.bundle",
+  "sha256": "db63d1af777e5d61a971b8c2ab61dce4b1e1cba1c45cb444481be6121fc112df",
+  "firma": "MEUCIErDnw41mowfPmBOxYtzujwK2YJfw3SA4HK+YHuGClpxAiEA7GvRSSsB8y7K8Y/zSWFGX4vtzMnXh8UPIbiS1OTm+2U=",
+  "notas": "Corrige el precio con grupo de precios (PedidosYa) y el botón de cobro sobre el teclado",
+  "fecha": "2026-12-18T14:42:19-05:00",
+  "commit": "827a518"
 }
