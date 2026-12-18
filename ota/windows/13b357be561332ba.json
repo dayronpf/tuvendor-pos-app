@@ -1,10 +1,10 @@
 {
-  "version": "20261218.1613-1.0.57-29db773",
+  "version": "20261218.1634-1.0.58-21e7101",
   "huella": "13b357be561332ba",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1613-1.0.57-29db773/tuvendor-ota-windows-20261218.1613-1.0.57-29db773.bundle",
-  "sha256": "0d3ad11ae892edf0817da306afb21bcb65bf219e987f80def54b83007d0e7d92",
-  "firma": "MEUCIQCAsjFuqjF17ub+oQbdqUvHzq5gs2j164C6lSpsHs/BvQIgMBv12PCC2Zvcrv8yh0GYB6eJe4P3YsdbwUlHFktSYdc=",
-  "notas": "Factura Fácil sin internet: número de documento con letra para que el agente use su consecutivo",
-  "fecha": "2026-12-18T16:13:28-05:00",
-  "commit": "29db773"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1634-1.0.58-21e7101/tuvendor-ota-windows-20261218.1634-1.0.58-21e7101.bundle",
+  "sha256": "efa8d406417454f39c26fcb2a764ed6e196c2b92500b872c1ad45c34008808c7",
+  "firma": "MEYCIQCOnGPMrj2tPlaMG/U3AJXyikywFntLUoBvYLdFtKLUZwIhALhBKOyxkQgabgTdtT+S/xfmLWp5lMnKOu1EoPI7NLb2",
+  "notas": "Pedidos a la planta en Administración (unidad fija, sin precios, también sin internet)",
+  "fecha": "2026-12-18T16:34:14-05:00",
+  "commit": "21e7101"
 }
