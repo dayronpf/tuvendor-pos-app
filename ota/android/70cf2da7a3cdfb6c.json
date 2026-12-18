@@ -1,10 +1,10 @@
 {
-  "version": "20261218.1634-1.0.58-21e7101",
+  "version": "20261218.1651-1.0.59-9cd97c9",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1634-1.0.58-21e7101/tuvendor-ota-20261218.1634-1.0.58-21e7101.bundle",
-  "sha256": "e1d541a2bfe1c69be3bf70079451005411caf4edf5c3002f08db4f7bbf7f043c",
-  "firma": "MEUCIQDgmbVkL4kL7zGuRhUmp7jVJer19NDPFK3TGwR3i5QV4AIgGIykw9ADedelf7Ow2mHkqmpPza1KXL0cC7RXwuIv69o=",
-  "notas": "Pedidos a la planta en Administración (unidad fija, sin precios, también sin internet)",
-  "fecha": "2026-12-18T16:34:14-05:00",
-  "commit": "21e7101"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1651-1.0.59-9cd97c9/tuvendor-ota-20261218.1651-1.0.59-9cd97c9.bundle",
+  "sha256": "2721308ad66c84fe3aecb94839efee651e765608035a4b71d4d6d0f262236f36",
+  "firma": "MEUCIQCVMgwqBIzcG4UeqSxn63VwJCJscaoKZ3br4hZWCMgFLwIgR9TXZXo1PGagliBN/F7Xr8zDykjxloRgHOmmVSPWAPU=",
+  "notas": "Pedir a planta más compacto en tablet",
+  "fecha": "2026-12-18T16:51:21-05:00",
+  "commit": "9cd97c9"
 }
