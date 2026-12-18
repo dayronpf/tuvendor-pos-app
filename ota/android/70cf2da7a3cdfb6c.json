@@ -1,10 +1,10 @@
 {
-  "version": "20261218.1609-1.0.56-fc6c35e",
+  "version": "20261218.1613-1.0.57-29db773",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1609-1.0.56-fc6c35e/tuvendor-ota-20261218.1609-1.0.56-fc6c35e.bundle",
-  "sha256": "b388017c01543f794ed22a754e3f6d75368e399a7b94f8b04fa8872d9a7e089d",
-  "firma": "MEQCIE5KPaaptW7fMBTAvJsJy68/U9RKvzE+GNC8HKo8b0mxAiBSM5Wim8lHhTvuYZCvRr0cpZKefUJq0hIB5qADbIXvjg==",
-  "notas": "QR largo de Factura Fácil completo al imprimir y reimprimir",
-  "fecha": "2026-12-18T16:09:53-05:00",
-  "commit": "fc6c35e"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1613-1.0.57-29db773/tuvendor-ota-20261218.1613-1.0.57-29db773.bundle",
+  "sha256": "7152d2360f39012807d76477087e0f5fa446730ff3b4a739ce5da2d358505ce0",
+  "firma": "MEQCIApwjzHG1mWlkpPQ1EUgyhKrd3yU/CkKe7rVbe4I0ql7AiB8f5Jn7vgxDQkiqN1D9feuKFIxLPCoRc7kLNS8Ff/0Xw==",
+  "notas": "Factura Fácil sin internet: número de documento con letra para que el agente use su consecutivo",
+  "fecha": "2026-12-18T16:13:28-05:00",
+  "commit": "29db773"
 }
