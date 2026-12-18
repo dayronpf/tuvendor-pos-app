@@ -31,6 +31,13 @@
   .qr { margin:22px auto 0; padding-top:18px; border-top:1px solid var(--borde); }
   .qr img { width:200px; height:200px; display:block; margin:0 auto; image-rendering:pixelated; }
   .qr p { margin:8px 0 0; font-size:14px; color:var(--suave); }
+  /* Un QR por descarga: se escanea con la cámara del equipo que se va a instalar. */
+  .qrs { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:24px; }
+  .qrs a { display:block; background:#fff; border:1px solid var(--borde); border-radius:16px; padding:14px 10px 12px; text-align:center; text-decoration:none; color:var(--texto); }
+  .qrs img { width:100%; max-width:180px; aspect-ratio:1; display:block; margin:0 auto 8px; image-rendering:pixelated; }
+  .qrs b { display:block; font-size:15px; color:var(--navy); }
+  .qrs span { display:block; font-size:12.5px; color:var(--suave); }
+  .qrs .grupo { grid-column:1/-1; font-size:13px; font-weight:700; color:var(--suave); text-transform:uppercase; letter-spacing:.04em; margin-top:6px; }
 </style>
 </head>
 <body>
@@ -44,10 +51,15 @@
       <a class="boton" id="android" href="https://github.com/dayronpf/tuvendor-pos-app/releases/latest/download/tuvendor-pos.apk">Descargar para Android<span class="peso" id="peso-android">tuvendor-pos.apk</span></a>
       <a class="boton segundo" id="windows" href="https://github.com/dayronpf/tuvendor-pos-app/releases/latest/download/tuvendor-pos-windows.exe">Descargar para Windows<span class="peso" id="peso-windows">tuvendor-pos-windows.exe</span></a>
     </div>
-    <div class="qr" id="qr">
-      <img src="img/qr-android.svg" alt="QR para descargar TuVendor POS para Android">
-      <p>Escanee con la tablet o el teléfono para descargar la app de Android</p>
-    </div>
+  </div>
+
+  <div class="qrs" id="qrs">
+    <div class="grupo">TuVendor POS</div>
+    <a href="https://github.com/dayronpf/tuvendor-pos-app/releases/latest/download/tuvendor-pos.apk"><img src="img/qr-android.svg" alt="QR TuVendor POS Android"><b>Android</b><span>Tablet o teléfono</span></a>
+    <a href="https://github.com/dayronpf/tuvendor-pos-app/releases/latest/download/tuvendor-pos-windows.exe"><img src="img/qr-windows.svg" alt="QR TuVendor POS Windows"><b>Windows</b><span>Computadora</span></a>
+    <div class="grupo">Agente de Factura Fácil</div>
+    <a href="https://hub.tuvendor.cloud/d.php?t=092ecb079a9ed76368cbeda45b724340f3a2cc6c845ba1fb"><img src="img/qr-agente-android.svg" alt="QR Agente Factura Fácil Android"><b>Android</b><span>Versión 1.1.0 · 3 MB</span></a>
+    <a href="https://hub.tuvendor.cloud/d.php?t=085c8b63d90e90025a9df14b3c11083998cd769f51686e4f"><img src="img/qr-agente-windows.svg" alt="QR Agente Factura Fácil Windows"><b>Windows</b><span>Versión 0.7.1.1 · 146 MB</span></a>
   </div>
 
   <h2>Cómo instalarla</h2>
@@ -78,8 +90,6 @@
   </div>
 </main>
 <script>
-  // En la misma tablet o teléfono Android el QR sobra: basta el botón.
-  if (/Android/i.test(navigator.userAgent)) document.getElementById('qr').hidden = true;
   // En una computadora con Windows, el botón de Windows va primero.
   if (/Windows NT/i.test(navigator.userAgent)) {
     var b = document.getElementById('botones'), w = document.getElementById('windows'), a = document.getElementById('android');
