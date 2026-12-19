@@ -1,10 +1,10 @@
 {
-  "version": "20261218.1926-1.0.63-3b5b402",
+  "version": "20261218.1941-1.0.64-41f21c2",
   "huella": "13b357be561332ba",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1926-1.0.63-3b5b402/tuvendor-ota-windows-20261218.1926-1.0.63-3b5b402.bundle",
-  "sha256": "0172e016fe0784211cbcac8e50b92a030ab7712a57c7e33640a29baf8367d913",
-  "firma": "MEUCIHYGhkNzqKFSA93TQt2OiaIsR67PrDlwv25+bobaB3szAiEA4Tq5QhoKSc3PVQ57etjTizTo+BTFs1I3iD6DbW1P5Bg=",
-  "notas": "Extras borrados no bloquean la venta; Pedir a planta con conexión inestable",
-  "fecha": "2026-12-18T19:27:10-05:00",
-  "commit": "3b5b402"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1941-1.0.64-41f21c2/tuvendor-ota-windows-20261218.1941-1.0.64-41f21c2.bundle",
+  "sha256": "2a1b489a6b1485b2dac6b8e9098d25e6494d04d5c49c52f5267f8162dd16da43",
+  "firma": "MEQCIHnayjBjSJVAXI/T8vGnmHPtEfdjHEhwKwVhsFfxVppkAiA4kAAx7YvPGbN8G5ZR4a69I5e4PPgQlUeTW7E6fpZ1nQ==",
+  "notas": "Selector de mesas nuevo en tablet",
+  "fecha": "2026-12-18T19:41:50-05:00",
+  "commit": "41f21c2"
 }
