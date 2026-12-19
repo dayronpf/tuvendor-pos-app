@@ -1,10 +1,10 @@
 {
-  "version": "20261218.1941-1.0.64-41f21c2",
+  "version": "20261218.2006-1.0.65-0908dba",
   "huella": "13b357be561332ba",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1941-1.0.64-41f21c2/tuvendor-ota-windows-20261218.1941-1.0.64-41f21c2.bundle",
-  "sha256": "2a1b489a6b1485b2dac6b8e9098d25e6494d04d5c49c52f5267f8162dd16da43",
-  "firma": "MEQCIHnayjBjSJVAXI/T8vGnmHPtEfdjHEhwKwVhsFfxVppkAiA4kAAx7YvPGbN8G5ZR4a69I5e4PPgQlUeTW7E6fpZ1nQ==",
-  "notas": "Selector de mesas nuevo en tablet",
-  "fecha": "2026-12-18T19:41:50-05:00",
-  "commit": "41f21c2"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.2006-1.0.65-0908dba/tuvendor-ota-windows-20261218.2006-1.0.65-0908dba.bundle",
+  "sha256": "73c26f2c39ebfb3561577b6bf845640a8ddb87e1f391726147658aaf0e09c77d",
+  "firma": "MEUCIQDMqPhC5QjxUafi7GnnmBBLbkg2v3Lm4g+ve2HXZaY+zwIgJyzfpqWR91QkDvh4/kfqb4FmhlBd2Tn4qTLm7Z4phhY=",
+  "notas": "Botones Pedir a planta y Administración con la caja cerrada; Enviar pedido claro",
+  "fecha": "2026-12-18T20:07:14-05:00",
+  "commit": "0908dba"
 }
