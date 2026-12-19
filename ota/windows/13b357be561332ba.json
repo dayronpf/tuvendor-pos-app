@@ -1,10 +1,10 @@
 {
-  "version": "20261218.1840-1.0.62-9c556ab",
+  "version": "20261218.1926-1.0.63-3b5b402",
   "huella": "13b357be561332ba",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1840-1.0.62-9c556ab/tuvendor-ota-windows-20261218.1840-1.0.62-9c556ab.bundle",
-  "sha256": "6fb12a481d0afbfce5d10055ac5cf0025ec592a6f44d8cd71247514c401403a2",
-  "firma": "MEUCIHPAFgB5S/WvpjG1hXlTJWhT2rQoVLoTyEYswP4uLLYYAiEAgCV6S+xgMf1bbFZO69sWZlnIMObPus72vCejL0Ko/PE=",
-  "notas": "Administración y Pedir a planta con la caja cerrada",
-  "fecha": "2026-12-18T18:40:51-05:00",
-  "commit": "9c556ab"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.1926-1.0.63-3b5b402/tuvendor-ota-windows-20261218.1926-1.0.63-3b5b402.bundle",
+  "sha256": "0172e016fe0784211cbcac8e50b92a030ab7712a57c7e33640a29baf8367d913",
+  "firma": "MEUCIHYGhkNzqKFSA93TQt2OiaIsR67PrDlwv25+bobaB3szAiEA4Tq5QhoKSc3PVQ57etjTizTo+BTFs1I3iD6DbW1P5Bg=",
+  "notas": "Extras borrados no bloquean la venta; Pedir a planta con conexión inestable",
+  "fecha": "2026-12-18T19:27:10-05:00",
+  "commit": "3b5b402"
 }
