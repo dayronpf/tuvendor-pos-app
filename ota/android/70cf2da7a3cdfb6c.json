@@ -1,10 +1,10 @@
 {
-  "version": "20261218.2006-1.0.65-0908dba",
+  "version": "20261218.2038-1.0.66-2f4c889",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.2006-1.0.65-0908dba/tuvendor-ota-20261218.2006-1.0.65-0908dba.bundle",
-  "sha256": "d42bd534be90c9fa467f2dcc20787c283356b2bbc981839bd6ec901f09938c64",
-  "firma": "MEUCIFUIwVEEbTC1t5Y9BvPeYpxjAWC6oN+oY4N8jITEKwmYAiEA8Wzn374bxGVDWeYdxvhP1Kde583BbDONBIT4r9oUPsQ=",
-  "notas": "Botones Pedir a planta y Administración con la caja cerrada; Enviar pedido claro",
-  "fecha": "2026-12-18T20:07:14-05:00",
-  "commit": "0908dba"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.2038-1.0.66-2f4c889/tuvendor-ota-20261218.2038-1.0.66-2f4c889.bundle",
+  "sha256": "d00fc9abf09694f869aada9f875f972d287de5d65ee33ffa30406c37c19fe633",
+  "firma": "MEQCIBGdPfT+PMz+j3gsAyaKGeN+Qgbim3S7YZN8i5VNHQIkAiAl/EM00tRxE2paCOi8D+QleUFXEod2a+w2ONNIzpUcCw==",
+  "notas": "Cerrar sesión como botón en Abrir Caja; encabezado del celular sin tapar el título",
+  "fecha": "2026-12-18T20:39:23-05:00",
+  "commit": "2f4c889"
 }
