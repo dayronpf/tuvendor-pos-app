@@ -1,10 +1,10 @@
 {
-  "version": "20261219.1023-1.0.67-6265797",
+  "version": "20261219.1051-1.0.68-86eac48",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261219.1023-1.0.67-6265797/tuvendor-ota-20261219.1023-1.0.67-6265797.bundle",
-  "sha256": "3a7594b55b882df09075754dc4268ad76d1e6af8ddec197f951fb186c9b47ae1",
-  "firma": "MEUCIEgSfRaXKiUJsEb9otAbUfcFe6TXxTB27SCDELS8hijXAiEApStkYMdVLVhVTN8CuQ2zLxOcBSRkj2e/G9Ax7i61VNk=",
-  "notas": "Nuevo gasto más rápido: una fila por línea, pago al pie, foto con IA y crear proveedor",
-  "fecha": "2026-12-19T10:23:53-05:00",
-  "commit": "6265797"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261219.1051-1.0.68-86eac48/tuvendor-ota-20261219.1051-1.0.68-86eac48.bundle",
+  "sha256": "777abd5b27febcc6e4e0b079a71b6f652a56202c22f9796722bb42c524de14f1",
+  "firma": "MEUCIEuzJPxGg+4sk0Pyx7tgi9rW9gMG/0bz8dG98zNs7IdUAiEAqKWOOMIMTu8kcbqwlvWm7QBChCSYgaJLKE5doj23SMI=",
+  "notas": "Con la caja cerrada: menú del usuario con Ajustes, Actualizaciones e Impresoras; aviso de actualización",
+  "fecha": "2026-12-19T10:51:14-05:00",
+  "commit": "86eac48"
 }
