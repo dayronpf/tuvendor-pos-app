@@ -1,10 +1,10 @@
 {
-  "version": "20261218.2038-1.0.66-2f4c889",
+  "version": "20261219.1023-1.0.67-6265797",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261218.2038-1.0.66-2f4c889/tuvendor-ota-20261218.2038-1.0.66-2f4c889.bundle",
-  "sha256": "d00fc9abf09694f869aada9f875f972d287de5d65ee33ffa30406c37c19fe633",
-  "firma": "MEQCIBGdPfT+PMz+j3gsAyaKGeN+Qgbim3S7YZN8i5VNHQIkAiAl/EM00tRxE2paCOi8D+QleUFXEod2a+w2ONNIzpUcCw==",
-  "notas": "Cerrar sesión como botón en Abrir Caja; encabezado del celular sin tapar el título",
-  "fecha": "2026-12-18T20:39:23-05:00",
-  "commit": "2f4c889"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261219.1023-1.0.67-6265797/tuvendor-ota-20261219.1023-1.0.67-6265797.bundle",
+  "sha256": "3a7594b55b882df09075754dc4268ad76d1e6af8ddec197f951fb186c9b47ae1",
+  "firma": "MEUCIEgSfRaXKiUJsEb9otAbUfcFe6TXxTB27SCDELS8hijXAiEApStkYMdVLVhVTN8CuQ2zLxOcBSRkj2e/G9Ax7i61VNk=",
+  "notas": "Nuevo gasto más rápido: una fila por línea, pago al pie, foto con IA y crear proveedor",
+  "fecha": "2026-12-19T10:23:53-05:00",
+  "commit": "6265797"
 }
