@@ -1,10 +1,10 @@
 {
-  "version": "20261219.1051-1.0.68-86eac48",
+  "version": "20261220.0011-1.0.69-a278c24",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261219.1051-1.0.68-86eac48/tuvendor-ota-20261219.1051-1.0.68-86eac48.bundle",
-  "sha256": "777abd5b27febcc6e4e0b079a71b6f652a56202c22f9796722bb42c524de14f1",
-  "firma": "MEUCIEuzJPxGg+4sk0Pyx7tgi9rW9gMG/0bz8dG98zNs7IdUAiEAqKWOOMIMTu8kcbqwlvWm7QBChCSYgaJLKE5doj23SMI=",
-  "notas": "Con la caja cerrada: menú del usuario con Ajustes, Actualizaciones e Impresoras; aviso de actualización",
-  "fecha": "2026-12-19T10:51:14-05:00",
-  "commit": "86eac48"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261220.0011-1.0.69-a278c24/tuvendor-ota-20261220.0011-1.0.69-a278c24.bundle",
+  "sha256": "ee26cc213fff65fd6f1e9033196b318912ec621bdd42470a45e795d26c477f83",
+  "firma": "MEQCIEXQVj1RAbOXT5BkHS+r2xujxsbpHJ1nxdSi6PuKLuSHAiAOwVg7DJ2OPTNti2p4j4Fp5mOmdSnN30h90CYfLKYOHg==",
+  "notas": "Compras a proveedores en Administración (con o sin IA): recibir por partes, abonar y aviso si es la planta",
+  "fecha": "2026-12-20T00:11:52-05:00",
+  "commit": "a278c24"
 }
