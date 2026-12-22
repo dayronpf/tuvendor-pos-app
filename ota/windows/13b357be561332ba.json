@@ -1,10 +1,10 @@
 {
-  "version": "20261220.0011-1.0.69-a278c24",
+  "version": "20261222.1246-1.0.70-561390e",
   "huella": "13b357be561332ba",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261220.0011-1.0.69-a278c24/tuvendor-ota-windows-20261220.0011-1.0.69-a278c24.bundle",
-  "sha256": "cee71632351f566ad5fc7f3699e86920c3a0b89f6435b40a16d7d2494982000c",
-  "firma": "MEQCIG2CCPV1/eJr3SSSOERuHnw0O5KlMoEtrkOs/GL7AhOZAiBNSfas0QsYU3axWJELPSeARpMCRzGepD/wYHvM6gRhoA==",
-  "notas": "Compras a proveedores en Administración (con o sin IA): recibir por partes, abonar y aviso si es la planta",
-  "fecha": "2026-12-20T00:11:52-05:00",
-  "commit": "a278c24"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261222.1246-1.0.70-561390e/tuvendor-ota-windows-20261222.1246-1.0.70-561390e.bundle",
+  "sha256": "ff4f0fa1221c6e7d0041e8e4ce1578a7a313e4ed461afacf914e5958bc614108",
+  "firma": "MEUCIQC0Noj2DjY1xOrxHVEsVXovYSpxfviqHp94t0Wa56AMaQIgfKmdtcqsO2QqmagcScZ8/iG+uN0TQHqiWvQ2KNjf2NY=",
+  "notas": "El enlace del equipo con el ERP ya no se puede perder desde la tablet",
+  "fecha": "2026-12-22T12:46:30-05:00",
+  "commit": "561390e"
 }
