@@ -1,10 +1,10 @@
 {
-  "version": "20261223.1651-1.0.75-99b28d5",
+  "version": "20261223.1708-1.0.76-4ca1460",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1651-1.0.75-99b28d5/tuvendor-ota-20261223.1651-1.0.75-99b28d5.bundle",
-  "sha256": "b21bc045b6cf2317b773377a6cbac7b9eb5add8a0b39984f6a37194b1d9cd362",
-  "firma": "MEUCIQDM40B3iYGmctj8xHMYBVZbCkQDnqaNHdplCPPiGmG8twIgJXRzWzLtwMd1GvWPztX2F3VJ43xhng0ft+tMbfsKdbc=",
-  "notas": "Ventana del producto: el precio correcto de la sucursal, cambio de precio y nota para cocina más grande",
-  "fecha": "2026-12-23T16:51:31-05:00",
-  "commit": "99b28d5"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1708-1.0.76-4ca1460/tuvendor-ota-20261223.1708-1.0.76-4ca1460.bundle",
+  "sha256": "ab8a0a3d831dff70ce774ad4b47e9805d56034d9db981dbe0730d74a1338cf85",
+  "firma": "MEUCIQDLcsmhDQCilJ754Hcocb7XuGKdN7OqmNW2fb3mxGiZhAIgWFVAbKOGqH65bVtmk1X7bQqTwSOpxohYVOn5ONNVfLA=",
+  "notas": "Métodos de pago de una venta desde Administración y botón Administración en la planta",
+  "fecha": "2026-12-23T17:08:41-05:00",
+  "commit": "4ca1460"
 }
