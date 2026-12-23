@@ -1,10 +1,10 @@
 {
-  "version": "20261223.1622-1.0.73-9947056",
+  "version": "20261223.1623-1.0.74-9871fd2",
   "huella": "8f485b6cfafe86ff",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1622-1.0.73-9947056/tuvendor-ota-windows-20261223.1622-1.0.73-9947056.bundle",
-  "sha256": "9081589f41669082a0f3f33b22e0822fa7c1bff73e43529c9fe45f450391558e",
-  "firma": "MEUCIGwWVoZgZhnE27l2PlrueFfa+eZuXwsCqvbzzNWifKLlAiEA8pFJnfWYYx45xUqyB4CT887L/Xg9pqsixD1FLEVIDCc=",
-  "notas": "Mismo código del APK 1.0.73",
-  "fecha": "2026-12-23T16:22:12-05:00",
-  "commit": "9947056"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1623-1.0.74-9871fd2/tuvendor-ota-windows-20261223.1623-1.0.74-9871fd2.bundle",
+  "sha256": "17e8342217cdf51056544df012b283c8e49737a11c5871f08155c1653002fcc4",
+  "firma": "MEUCIQCuVphfpxY7QP2eGYWLnPSgHggv5yVbl0cMwhf2G6DtZQIgc+ZbnBg9a7maJAF4/VMhwtEhQUfnHOz/gc7LYlJJ7/8=",
+  "notas": "Enviar pedido a la planta: lista completa y botón Cancelar",
+  "fecha": "2026-12-23T16:23:26-05:00",
+  "commit": "9871fd2"
 }
