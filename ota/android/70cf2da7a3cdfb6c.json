@@ -1,10 +1,10 @@
 {
-  "version": "20261223.1708-1.0.76-4ca1460",
+  "version": "20261223.1811-1.0.77-d86e3be",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1708-1.0.76-4ca1460/tuvendor-ota-20261223.1708-1.0.76-4ca1460.bundle",
-  "sha256": "ab8a0a3d831dff70ce774ad4b47e9805d56034d9db981dbe0730d74a1338cf85",
-  "firma": "MEUCIQDLcsmhDQCilJ754Hcocb7XuGKdN7OqmNW2fb3mxGiZhAIgWFVAbKOGqH65bVtmk1X7bQqTwSOpxohYVOn5ONNVfLA=",
-  "notas": "Métodos de pago de una venta desde Administración y botón Administración en la planta",
-  "fecha": "2026-12-23T17:08:41-05:00",
-  "commit": "4ca1460"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1811-1.0.77-d86e3be/tuvendor-ota-20261223.1811-1.0.77-d86e3be.bundle",
+  "sha256": "a4fe08498c7835c99bd42e184d2e3e42347a3d441794ff1297f29be2411560f2",
+  "firma": "MEYCIQCIjT+Ytp4vODfxaIui8pymjsw9p/6VnQbXOn498XqN0QIhAMtxOs33wYwRPJBQkGu+Ng1k0LOCelwPH8ZWEF9vfNzp",
+  "notas": "Al cobrar en efectivo sin imprimir ya no sale un pedazo de papel en blanco",
+  "fecha": "2026-12-23T18:11:39-05:00",
+  "commit": "d86e3be"
 }
