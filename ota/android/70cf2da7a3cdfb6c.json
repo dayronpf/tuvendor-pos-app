@@ -1,10 +1,10 @@
 {
-  "version": "20261222.1246-1.0.70-561390e",
+  "version": "20261223.0958-1.0.71-3fdf26e",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261222.1246-1.0.70-561390e/tuvendor-ota-20261222.1246-1.0.70-561390e.bundle",
-  "sha256": "67ba33fc2effd815b7113de09899afc322972f3f587b5e7e93d69d04c7ae7e48",
-  "firma": "MEUCIHToKsUX7G1krnkNqMFV522FtBxN5sHM8Q/o4962jFeFAiEArnz/suz4gVrog4rvlZeBX9ek/II2RnUl9JIltZXyfcU=",
-  "notas": "El enlace del equipo con el ERP ya no se puede perder desde la tablet",
-  "fecha": "2026-12-22T12:46:30-05:00",
-  "commit": "561390e"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.0958-1.0.71-3fdf26e/tuvendor-ota-20261223.0958-1.0.71-3fdf26e.bundle",
+  "sha256": "1cd4302ca025d5c8411cdaa051e191ddb53db34b93fce7fe33da780aaf9411d7",
+  "firma": "MEYCIQCMjMNq3YGUzJ4x6BCbzoNGiPt92Fn7JQz0AbcxvJUaMwIhAPw0aP0UDA0b+67/xw6X9wwbad7nX+jLKk0Ry5kybEDN",
+  "notas": "Mismo código del APK 1.0.71",
+  "fecha": "2026-12-23T09:58:55-05:00",
+  "commit": "3fdf26e"
 }
