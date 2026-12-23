@@ -1,10 +1,10 @@
 {
-  "version": "20261223.1623-1.0.74-9871fd2",
+  "version": "20261223.1651-1.0.75-99b28d5",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1623-1.0.74-9871fd2/tuvendor-ota-20261223.1623-1.0.74-9871fd2.bundle",
-  "sha256": "7d646a1e98cb04d0a11b211335a5b9d781ff3c67872220ec5628e4911967699e",
-  "firma": "MEQCIGuyeScXmi7JrMG0JwVzRgWuye+1n0I/8LajO+9uRSgJAiBTFrnlI2QF9t33F4eZfxyqxW2Q9sI/EF0cck1JxESH+w==",
-  "notas": "Enviar pedido a la planta: lista completa y botón Cancelar",
-  "fecha": "2026-12-23T16:23:26-05:00",
-  "commit": "9871fd2"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1651-1.0.75-99b28d5/tuvendor-ota-20261223.1651-1.0.75-99b28d5.bundle",
+  "sha256": "b21bc045b6cf2317b773377a6cbac7b9eb5add8a0b39984f6a37194b1d9cd362",
+  "firma": "MEUCIQDM40B3iYGmctj8xHMYBVZbCkQDnqaNHdplCPPiGmG8twIgJXRzWzLtwMd1GvWPztX2F3VJ43xhng0ft+tMbfsKdbc=",
+  "notas": "Ventana del producto: el precio correcto de la sucursal, cambio de precio y nota para cocina más grande",
+  "fecha": "2026-12-23T16:51:31-05:00",
+  "commit": "99b28d5"
 }
