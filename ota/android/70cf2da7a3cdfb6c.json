@@ -1,10 +1,10 @@
 {
-  "version": "20261223.1408-1.0.72-27dc766",
+  "version": "20261223.1622-1.0.73-9947056",
   "huella": "70cf2da7a3cdfb6c",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1408-1.0.72-27dc766/tuvendor-ota-20261223.1408-1.0.72-27dc766.bundle",
-  "sha256": "f22026ea9709f5fc11add07b17fd7d675f4dd5e1a95ea01c64eac620c667cd48",
-  "firma": "MEQCIAXpyA9SExzpFFAFgV8L3tssxtyHLL0Lw/H1wSjyjGt7AiB88FKcokF7Fo3hfvYA+yk5Tcbl2xST32PMvxUBhUIevw==",
-  "notas": "Mismo código del APK 1.0.72",
-  "fecha": "2026-12-23T14:08:37-05:00",
-  "commit": "27dc766"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1622-1.0.73-9947056/tuvendor-ota-20261223.1622-1.0.73-9947056.bundle",
+  "sha256": "83b9602fe2f02d55ddd69da8df93b9e8f0c287c5bc2035c5cf8627b32205c4e7",
+  "firma": "MEYCIQCb7TJ1q41YGlCNiQrvWogaisUv6Cxf4PBhVLz8z8gaqwIhAIunFHBdaj3zlohkR3woKtg/4QN91XRs5YzkmwQlHpqT",
+  "notas": "Mismo código del APK 1.0.73",
+  "fecha": "2026-12-23T16:22:12-05:00",
+  "commit": "9947056"
 }
