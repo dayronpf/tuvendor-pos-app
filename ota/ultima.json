@@ -1,9 +1,9 @@
 {
-  "version": "1.0.48",
-  "codigo": 26,
-  "commit": "6e7ec64",
-  "fecha": "2026-12-16T19:08:12-0500",
-  "apk": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/v1.0.48/tuvendor-pos.apk",
-  "exe": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/v1.0.48/tuvendor-pos-windows.exe",
+  "version": "1.0.71",
+  "codigo": 27,
+  "commit": "3fdf26e",
+  "fecha": "2026-12-23T09:59:20-0500",
+  "apk": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/v1.0.71/tuvendor-pos.apk",
+  "exe": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/v1.0.71/tuvendor-pos-windows.exe",
   "pagina": "https://dayronpf.github.io/tuvendor-pos-app/"
 }
