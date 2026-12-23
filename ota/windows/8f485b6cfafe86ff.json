@@ -1,10 +1,10 @@
 {
-  "version": "20261223.1811-1.0.77-d86e3be",
+  "version": "20261223.1833-1.0.78-9f9261f",
   "huella": "8f485b6cfafe86ff",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1811-1.0.77-d86e3be/tuvendor-ota-windows-20261223.1811-1.0.77-d86e3be.bundle",
-  "sha256": "6ff6bd04cf683ce1020b50acdf4f2c164d0ab98e58b12df11e395244781a23a8",
-  "firma": "MEUCIQCQZo+oTvXgcm7mi+tLXQ9E3gUFVBD10behHCz3DoGMnwIgcUhAxZm4oSk1Byc/+Pdx79Ax/8/YT1CinV7/QhNLXvo=",
-  "notas": "Al cobrar en efectivo sin imprimir ya no sale un pedazo de papel en blanco",
-  "fecha": "2026-12-23T18:11:39-05:00",
-  "commit": "d86e3be"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1833-1.0.78-9f9261f/tuvendor-ota-windows-20261223.1833-1.0.78-9f9261f.bundle",
+  "sha256": "7c9bc073ef98a08b32dd906758e7736568d9cfe687309925655c06839f7ed465",
+  "firma": "MEYCIQCYCu5K9dhXanZ6PRWzihVrYJXSfeXoblNsyc8redWkWgIhAMLo4ZCybWavrQpez0qnQ34prTaGA9xrf703jmHjGjmU",
+  "notas": "Precuenta imprime solo la cuenta abierta, o deja elegir si la mesa está dividida. Pedidos muestra solo los de su sucursal y su caja",
+  "fecha": "2026-12-23T18:33:24-05:00",
+  "commit": "9f9261f"
 }
