@@ -1,0 +1,10 @@
+{
+  "version": "20261228.1636-1.0.80-ecf4307",
+  "huella": "403f851d515dc595",
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261228.1636-1.0.80-ecf4307/tuvendor-ota-windows-20261228.1636-1.0.80-ecf4307.bundle",
+  "sha256": "fd40c48b430a25ad98e9336f41aaf9b8da317b7daf93ed2a1693f2e64633fb79",
+  "firma": "MEYCIQCYma5q+munbkIz7qG3YV2f8QHhOrq/oN12qBwVWvgyZAIhALczR6sYHXImk4HYLfUMcO7m2QCDPHuaYykkiCB5BD8G",
+  "notas": "Mismo código del APK 1.0.80",
+  "fecha": "2026-12-28T16:37:07-05:00",
+  "commit": "ecf4307"
+}
