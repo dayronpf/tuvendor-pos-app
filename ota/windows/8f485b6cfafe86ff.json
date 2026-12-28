@@ -1,10 +1,10 @@
 {
-  "version": "20261223.1833-1.0.78-9f9261f",
+  "version": "20261228.1517-1.0.79-e7d77c9",
   "huella": "8f485b6cfafe86ff",
-  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261223.1833-1.0.78-9f9261f/tuvendor-ota-windows-20261223.1833-1.0.78-9f9261f.bundle",
-  "sha256": "7c9bc073ef98a08b32dd906758e7736568d9cfe687309925655c06839f7ed465",
-  "firma": "MEYCIQCYCu5K9dhXanZ6PRWzihVrYJXSfeXoblNsyc8redWkWgIhAMLo4ZCybWavrQpez0qnQ34prTaGA9xrf703jmHjGjmU",
-  "notas": "Precuenta imprime solo la cuenta abierta, o deja elegir si la mesa está dividida. Pedidos muestra solo los de su sucursal y su caja",
-  "fecha": "2026-12-23T18:33:24-05:00",
-  "commit": "9f9261f"
+  "url": "https://github.com/dayronpf/tuvendor-pos-app/releases/download/ota-20261228.1517-1.0.79-e7d77c9/tuvendor-ota-windows-20261228.1517-1.0.79-e7d77c9.bundle",
+  "sha256": "674174d2ce4f6dadfd2163800f107c65d2436cfe8754475dc4d512b114cc5143",
+  "firma": "MEUCIENXy6UsuaANmD5X/fSesypG0GSogIjEhTUprg4rCZvDAiEAi7+MjTdp4MSqIliJ+J3m4kdqG5vDE4durBkwCpelEMY=",
+  "notas": "Toma de inventario: eliminar un conteo, Total por defecto y + del 10 al 100 %",
+  "fecha": "2026-12-28T15:17:50-05:00",
+  "commit": "e7d77c9"
 }
